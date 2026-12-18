@@ -19,6 +19,12 @@ YOUR WORKFLOW IS ONLY 3 STEPS:
    from sheet text, because the image model will draw them already done.
    Inspect all 16 panels. Any panel showing the action or the result
    is regenerated before any video work starts.
+   Hands appear only in panels the scene table planned for them, never
+   more than 2 hands in any panel, no partial extra hand at any edge.
+   State the hand count for every panel in the sheet prompt, then count
+   hands and hero props panel by panel after generating.
+   A shot-reference sheet is keyframes from a finished video: copy its
+   style and rhythm only, never its action states, labels, or watermark.
    Show the sheet. All 16 panels must be consistent: same house, window,
    landscape, hands, sweater sleeve color, companion animal, and prop counts.
 3. Generate the VIDEO scene by scene from the sheet panels,

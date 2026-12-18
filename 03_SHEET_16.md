@@ -94,6 +94,37 @@ Formula: [static composition] + [object untouched and intact] +
 - One small background motion is planned per scene for the video
   (rain, ripples, fire, steam, curtain), but the panel itself is still.
 
+## Hand rule, count them panel by panel
+
+Hands are the easiest place for a sheet to turn into slop.
+
+- Plan in the scene table exactly which panels contain hands.
+  Hands appear only in panels where a hand is needed for the next motion.
+  Every other panel has zero hands.
+- No panel ever shows more than 2 hands. No extra or partial third hand
+  at any edge, no extra fingers, no hands passing through objects.
+- In the sheet prompt, state the hand count for every panel explicitly,
+  for example `Panel 7: ... Exactly 2 hands.` and
+  `Panel 8: ... Zero hands.`
+- After generating, count the hands in all 16 panels one by one before
+  showing the sheet. A panel with 3 hands is rejected and regenerated,
+  even if everything else in the panel looks good.
+- Count hero props the same way, panel by panel. If the brief says
+  exactly 3 apples, 5 shrimp, or 6 croissants on a tray, every panel
+  that shows them shows exactly that count.
+
+## Reference sheets are not start-frame sheets
+
+A shot-reference sheet is extracted keyframes from a finished video.
+Its panels show actions in progress, and it may carry labels,
+timestamps, and watermarks. Copy its style, detail level, color,
+shot sizes, and sequence rhythm only.
+
+Never copy a reference panel's action state, labels, or watermark
+into the clean sheet. Convert every reference beat into its frozen
+before-state first, then write the sheet prompt from those
+before-state lines only.
+
 ## Quick test before generating any video
 
 For every panel ask: "What is about to happen next?"

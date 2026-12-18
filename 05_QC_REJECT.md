@@ -19,6 +19,11 @@ If one point hits, fix only that scene. Do not redo everything.
 - [ ] Prop counts change: fruit, hero food, cups, animals.
 - [ ] A face, full person, text, numbers, logo, or watermark
       appears on the clean sheet.
+- [ ] Any panel shows more than 2 hands, a partial extra hand at an
+      edge, or hands in a panel the scene table planned with zero hands.
+      Count hands panel by panel; do not eyeball the whole sheet.
+- [ ] A reference sheet's labels, timestamps, watermark, or
+      action-in-progress state was copied into the clean sheet.
 - [ ] A panel does not make the next motion obvious.
 
 ## Reject a video scene if
