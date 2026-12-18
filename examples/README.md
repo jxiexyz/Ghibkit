@@ -1,11 +1,9 @@
-# Examples (fixed style only)
+# Example (only one, fixed style)
 
-All examples here use the FIXED style approved 2026-12-18. Older example
-boards and anchors were removed so agents cannot drift to old styles.
-
-- `example-new-story-beach-clams.webp`: new story (beach clams and seaweed)
-  in the fixed style, proves style transfer to a different setting.
-- `example-24-panel-measured.webp`: 24-panel sheet measured with
-  coco-stylecard, metrics matching the reference sheet.
-- Main anchor: `style/anchors/approved-fixed-style-sheet.webp`.
+- `example-fixed-style.webp`: THE example. User approved 2026-12-18 as
+  1000% the target style. Background large soft quiet masses, foreground
+  bold line detail on every element, huge hands, close crop, dark muted
+  warm grade. Every generation must match this sheet.
+- Same file is the main anchor: `style/anchors/approved-fixed-style-sheet.webp`.
 - Reference: `reference/forest-stream-24-keyframes.webp`.
+No other examples. Do not invent or reuse older styles.
