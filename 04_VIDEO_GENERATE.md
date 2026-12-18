@@ -42,7 +42,7 @@ Simplify the motion: one verb, one object, one clear direction.
 
 ## Per-scene video prompt template
 
-    Animate this exact start frame in cozy-ghibli-detailed-v2 style.
+    Animate this exact start frame in cozy-clean-cel-v3 style.
     Locked-off static camera, no zoom, no pan, no camera movement.
     The scene begins in the BEFORE state shown in the frame.
     Only this motion: [ONE MOTION, for example: the knife slowly cuts

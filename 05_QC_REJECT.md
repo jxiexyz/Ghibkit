@@ -15,6 +15,11 @@ If one point hits, fix only that scene. Do not redo everything.
 - [ ] The style misses: photographic grass detail, realistic water
       reflections, droplet-covered leaves, dense rain, gritty texture,
       neon colors.
+- [ ] The rendering is too detailed: dense foliage texture, leaf veins,
+      individual grass blades, detailed wood grain, textured brushstrokes,
+      gradient-heavy or glossy shading, busy backgrounds. The target is
+      clean cel: big flat color shapes, 2-tone shading, readable at
+      thumbnail size. Rich painterly detail is a reject, not a bonus.
 - [ ] House, window, landscape, hands, or sleeve color change between panels.
 - [ ] Prop counts change: fruit, hero food, cups, animals.
 - [ ] A face, full person, text, numbers, logo, or watermark
@@ -35,7 +40,8 @@ If one point hits, fix only that scene. Do not redo everything.
 - [ ] Objects morph, melt, appear, disappear, or pass through hands.
 - [ ] Fingers change, hands multiply, a face, person, or new animal appears.
 - [ ] Color or style drifts from the sheet: green turns neon,
-      the interior turns cold, shading turns realistic or flat-vector.
+      the interior turns cold, shading turns realistic, or the scene
+      gains painterly detail and texture the clean cel sheet did not have.
 - [ ] Rain stops or starts for no reason mid-story.
 - [ ] The scene duration misses the table badly,
       or there is a dissolve or fade transition.
