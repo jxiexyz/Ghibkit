@@ -57,6 +57,8 @@ def main():
     print(f"- Red accent: {pick['accent']}")
     print(f"- Companion animal: {pick['companion']}")
     print(f"- Sweater sleeve color: {pick['sleeve']}")
+    print(f"- Activity chain: {pick.get('activity_chain','')}")
+    print(f"- Payoff: {pick.get('payoff','')}")
     print()
     print("Next step: make the 16-panel sheet, every panel in the state")
     print("BEFORE the action, following 03_SHEET_16.md. Then generate")

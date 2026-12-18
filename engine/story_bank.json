@@ -7,7 +7,9 @@
     "drink": "barley tea",
     "accent": "camellia red",
     "companion": "none",
-    "sleeve": "cream"
+    "sleeve": "cream",
+    "activity_chain": "pick or prepare honey, make castella cake, serve with barley tea",
+    "payoff": "finished castella cake close-up, cat reaction"
   },
   {
     "title": "Dorayaki in the Tea Fields",
@@ -17,7 +19,9 @@
     "drink": "hojicha",
     "accent": "vermilion bridge",
     "companion": "black cat",
-    "sleeve": "mustard-yellow"
+    "sleeve": "mustard-yellow",
+    "activity_chain": "pick or prepare azuki beans, make dorayaki, serve with hojicha",
+    "payoff": "finished dorayaki close-up, cat reaction"
   },
   {
     "title": "Taiyaki by the Village River",
@@ -27,7 +31,9 @@
     "drink": "green tea",
     "accent": "red maple",
     "companion": "none",
-    "sleeve": "sage green"
+    "sleeve": "sage green",
+    "activity_chain": "pick or prepare custard, make taiyaki, serve with green tea",
+    "payoff": "finished taiyaki close-up, cat reaction"
   },
   {
     "title": "Grilled Miso Onigiri",
@@ -37,7 +43,9 @@
     "drink": "miso soup",
     "accent": "red umbrella",
     "companion": "brown dog",
-    "sleeve": "navy"
+    "sleeve": "navy",
+    "activity_chain": "pick or prepare rice and miso, make grilled onigiri, serve with miso soup",
+    "payoff": "finished grilled onigiri close-up, cat reaction"
   },
   {
     "title": "Pumpkin Soup at the Field",
@@ -47,7 +55,9 @@
     "drink": "ginger tea",
     "accent": "orange pumpkin",
     "companion": "black cat",
-    "sleeve": "cream"
+    "sleeve": "cream",
+    "activity_chain": "pick or prepare pumpkin, make pumpkin soup, serve with ginger tea",
+    "payoff": "finished pumpkin soup close-up, cat reaction"
   },
   {
     "title": "Apple Pie in the Orchard",
@@ -57,7 +67,9 @@
     "drink": "cinnamon tea",
     "accent": "red apples",
     "companion": "none",
-    "sleeve": "rust red"
+    "sleeve": "rust red",
+    "activity_chain": "pick or prepare apples, make apple pie, serve with cinnamon tea",
+    "payoff": "finished apple pie close-up, cat reaction"
   },
   {
     "title": "Cinnamon Rolls on the Village Road",
@@ -67,7 +79,9 @@
     "drink": "hot milk",
     "accent": "red postbox",
     "companion": "white cat",
-    "sleeve": "mustard-yellow"
+    "sleeve": "mustard-yellow",
+    "activity_chain": "pick or prepare cinnamon, make cinnamon rolls, serve with hot milk",
+    "payoff": "finished cinnamon rolls close-up, cat reaction"
   },
   {
     "title": "Caramel Pudding on the Porch",
@@ -77,7 +91,9 @@
     "drink": "black tea",
     "accent": "red geranium",
     "companion": "none",
-    "sleeve": "sage green"
+    "sleeve": "sage green",
+    "activity_chain": "pick or prepare eggs and milk, make caramel pudding, serve with black tea",
+    "payoff": "finished caramel pudding close-up, cat reaction"
   },
   {
     "title": "Roasted Sweet Potato and Ginger Tea",
@@ -87,7 +103,9 @@
     "drink": "ginger tea",
     "accent": "red maple",
     "companion": "brown dog",
-    "sleeve": "cream"
+    "sleeve": "cream",
+    "activity_chain": "pick or prepare sweet potatoes, make roasted sweet potato, serve with ginger tea",
+    "payoff": "finished roasted sweet potato close-up, cat reaction"
   },
   {
     "title": "Mitarashi Dango in the Bamboo Forest",
@@ -97,7 +115,9 @@
     "drink": "green tea",
     "accent": "vermilion torii",
     "companion": "none",
-    "sleeve": "navy"
+    "sleeve": "navy",
+    "activity_chain": "pick or prepare rice flour, make mitarashi dango, serve with green tea",
+    "payoff": "finished mitarashi dango close-up, cat reaction"
   },
   {
     "title": "Anmitsu in the Citrus Grove",
@@ -107,7 +127,9 @@
     "drink": "barley tea",
     "accent": "orange fruit",
     "companion": "black cat",
-    "sleeve": "cream"
+    "sleeve": "cream",
+    "activity_chain": "pick or prepare mandarin oranges, make anmitsu, serve with barley tea",
+    "payoff": "finished anmitsu close-up, cat reaction"
   },
   {
     "title": "Tofu Miso Soup on a Rainy Morning",
@@ -117,7 +139,9 @@
     "drink": "green tea",
     "accent": "red camellia",
     "companion": "none",
-    "sleeve": "sage green"
+    "sleeve": "sage green",
+    "activity_chain": "pick or prepare tofu and wakame, make miso soup, serve with green tea",
+    "payoff": "finished miso soup close-up, cat reaction"
   },
   {
     "title": "Vegetable Curry at the Garden House",
@@ -127,7 +151,9 @@
     "drink": "barley tea",
     "accent": "red tomatoes",
     "companion": "brown dog",
-    "sleeve": "mustard-yellow"
+    "sleeve": "mustard-yellow",
+    "activity_chain": "pick or prepare carrots and potatoes, make vegetable curry rice, serve with barley tea",
+    "payoff": "finished vegetable curry rice close-up, cat reaction"
   },
   {
     "title": "Honey Pancakes in the Flower Meadow",
@@ -137,7 +163,9 @@
     "drink": "black tea",
     "accent": "red poppies",
     "companion": "white cat",
-    "sleeve": "cream"
+    "sleeve": "cream",
+    "activity_chain": "pick or prepare honey and berries, make pancakes, serve with black tea",
+    "payoff": "finished pancakes close-up, cat reaction"
   },
   {
     "title": "Steamed Yuzu Rice Cakes",
@@ -147,7 +175,9 @@
     "drink": "yuzu tea",
     "accent": "yellow yuzu",
     "companion": "none",
-    "sleeve": "sage green"
+    "sleeve": "sage green",
+    "activity_chain": "pick or prepare yuzu, make steamed rice cakes, serve with yuzu tea",
+    "payoff": "finished steamed rice cakes close-up, cat reaction"
   },
   {
     "title": "Yuzu Jam Toast",
@@ -157,7 +187,9 @@
     "drink": "black tea",
     "accent": "yellow yuzu",
     "companion": "black cat",
-    "sleeve": "rust red"
+    "sleeve": "rust red",
+    "activity_chain": "pick or prepare yuzu, make yuzu jam toast, serve with black tea",
+    "payoff": "finished yuzu jam toast close-up, cat reaction"
   },
   {
     "title": "Hot Chocolate at the Light-Snow House",
@@ -167,7 +199,9 @@
     "drink": "hot chocolate",
     "accent": "red scarf on fence",
     "companion": "none",
-    "sleeve": "cream"
+    "sleeve": "cream",
+    "activity_chain": "pick or prepare cocoa, make hot chocolate with marshmallow, serve with hot chocolate",
+    "payoff": "finished hot chocolate with marshmallow close-up, cat reaction"
   },
   {
     "title": "Corn Soup at the Corn Field",
@@ -177,7 +211,9 @@
     "drink": "barley tea",
     "accent": "red barn",
     "companion": "brown dog",
-    "sleeve": "mustard-yellow"
+    "sleeve": "mustard-yellow",
+    "activity_chain": "pick or prepare corn, make corn soup, serve with barley tea",
+    "payoff": "finished corn soup close-up, cat reaction"
   },
   {
     "title": "Vegetable Gyoza in the Village Kitchen",
@@ -187,7 +223,9 @@
     "drink": "green tea",
     "accent": "red chili strings",
     "companion": "none",
-    "sleeve": "navy"
+    "sleeve": "navy",
+    "activity_chain": "pick or prepare cabbage, make vegetable gyoza, serve with green tea",
+    "payoff": "finished vegetable gyoza close-up, cat reaction"
   },
   {
     "title": "Takoyaki on the Cloudy Coast",
@@ -197,7 +235,9 @@
     "drink": "barley tea",
     "accent": "red lantern",
     "companion": "seagull",
-    "sleeve": "cream"
+    "sleeve": "cream",
+    "activity_chain": "pick or prepare octopus and batter, make takoyaki, serve with barley tea",
+    "payoff": "finished takoyaki close-up, cat reaction"
   },
   {
     "title": "Potato Korokke at the Field",
@@ -207,7 +247,9 @@
     "drink": "miso soup",
     "accent": "red tractor far away",
     "companion": "black cat",
-    "sleeve": "sage green"
+    "sleeve": "sage green",
+    "activity_chain": "pick or prepare potatoes, make potato korokke, serve with miso soup",
+    "payoff": "finished potato korokke close-up, cat reaction"
   },
   {
     "title": "Cream Stew at the Forest House",
@@ -217,7 +259,9 @@
     "drink": "herb tea",
     "accent": "red mushrooms",
     "companion": "none",
-    "sleeve": "cream"
+    "sleeve": "cream",
+    "activity_chain": "pick or prepare mushrooms and carrots, make cream stew, serve with herb tea",
+    "payoff": "finished cream stew close-up, cat reaction"
   },
   {
     "title": "Red Bean Zenzai",
@@ -227,7 +271,9 @@
     "drink": "green tea",
     "accent": "red camellia",
     "companion": "white cat",
-    "sleeve": "mustard-yellow"
+    "sleeve": "mustard-yellow",
+    "activity_chain": "pick or prepare azuki beans, make zenzai with mochi, serve with green tea",
+    "payoff": "finished zenzai with mochi close-up, cat reaction"
   },
   {
     "title": "Milk Bread at the Small Farm",
@@ -237,6 +283,296 @@
     "drink": "hot milk",
     "accent": "red barn",
     "companion": "brown dog",
-    "sleeve": "cream"
+    "sleeve": "cream",
+    "activity_chain": "pick or prepare milk, make milk bread, serve with hot milk",
+    "payoff": "finished milk bread close-up, cat reaction"
+  },
+  {
+    "title": "Pulling Daikon and Washing Them in the River",
+    "setting": "vegetable field and river",
+    "main_ingredient": "daikon radishes",
+    "main_food": "pickled daikon",
+    "drink": "barley tea",
+    "accent": "red bucket",
+    "companion": "black cat",
+    "sleeve": "cream",
+    "activity_chain": "pull daikon from the soil, carry them in a basket, wash them in the clear river, slice and pickle them in a jar",
+    "payoff": "jar of white pickles held up to the light, cat watching"
+  },
+  {
+    "title": "Harvesting Tomatoes Before the Rain",
+    "setting": "tomato garden",
+    "main_ingredient": "tomatoes",
+    "main_food": "tomato salad",
+    "drink": "herb tea",
+    "accent": "red tomatoes",
+    "companion": "none",
+    "sleeve": "sage green",
+    "activity_chain": "pick ripe tomatoes from the vines, wash them under the garden tap, slice them, dress the salad",
+    "payoff": "glossy tomato salad close-up"
+  },
+  {
+    "title": "Collecting Eggs and Making Tamagoyaki",
+    "setting": "small chicken coop",
+    "main_ingredient": "eggs",
+    "main_food": "tamagoyaki",
+    "drink": "miso soup",
+    "accent": "red comb hens",
+    "companion": "brown dog",
+    "sleeve": "mustard-yellow",
+    "activity_chain": "collect warm eggs from the coop, crack and whisk, roll the omelette in the pan, slice it",
+    "payoff": "layered tamagoyaki slices, steam rising"
+  },
+  {
+    "title": "Fishing at the Village River",
+    "setting": "village river",
+    "main_ingredient": "river fish",
+    "main_food": "grilled fish",
+    "drink": "green tea",
+    "accent": "red bobber",
+    "companion": "black cat",
+    "sleeve": "navy",
+    "activity_chain": "cast a line from the wooden bridge, catch a small fish, clean it by the river, grill it over charcoal",
+    "payoff": "grilled fish with crisp skin, cat staring"
+  },
+  {
+    "title": "Mushroom Hunting After Rain",
+    "setting": "cedar forest",
+    "main_ingredient": "mushrooms",
+    "main_food": "mushroom rice",
+    "drink": "miso soup",
+    "accent": "red mushrooms",
+    "companion": "none",
+    "sleeve": "rust red",
+    "activity_chain": "walk the wet forest path, find mushrooms under a log, brush them clean, cook mushroom rice in a clay pot",
+    "payoff": "clay pot lid lifted, steam and mushrooms"
+  },
+  {
+    "title": "Laundry Day and the Sudden Storm",
+    "setting": "farmhouse garden",
+    "main_ingredient": "laundry",
+    "main_food": "folded warm laundry",
+    "drink": "barley tea",
+    "accent": "pastel shirts",
+    "companion": "white cat",
+    "sleeve": "cream",
+    "activity_chain": "hang laundry in the sun, wind picks up, rush to take it down, fold it indoors while rain falls",
+    "payoff": "stack of folded laundry, cat sleeping on top"
+  },
+  {
+    "title": "Repairing a Bicycle by the Shed",
+    "setting": "farmhouse shed",
+    "main_ingredient": "bicycle chain",
+    "main_food": "repaired bicycle ride",
+    "drink": "lemonade",
+    "accent": "red bicycle",
+    "companion": "brown dog",
+    "sleeve": "navy",
+    "activity_chain": "find the loose chain, oil and fix it with tools, pump the tires, test ride down the village road",
+    "payoff": "bicycle bell ringing, road ahead"
+  },
+  {
+    "title": "Making Strawberry Jam",
+    "setting": "strawberry patch",
+    "main_ingredient": "strawberries",
+    "main_food": "strawberry jam toast",
+    "drink": "black tea",
+    "accent": "red strawberries",
+    "companion": "black cat",
+    "sleeve": "cream",
+    "activity_chain": "pick strawberries, wash them, simmer jam in a copper pot, spread on toast",
+    "payoff": "jam jar and glossy toast close-up"
+  },
+  {
+    "title": "Feeding the Ducks at the Pond",
+    "setting": "village pond",
+    "main_ingredient": "bread and greens",
+    "main_food": "duck feeding",
+    "drink": "barley tea",
+    "accent": "red maple",
+    "companion": "ducks",
+    "sleeve": "sage green",
+    "activity_chain": "chop greens, walk to the pond, scatter feed, ducklings follow in a line",
+    "payoff": "ducklings in a row on rippling water"
+  },
+  {
+    "title": "Planting Rice Seedlings",
+    "setting": "rice fields",
+    "main_ingredient": "rice seedlings",
+    "main_food": "planted rice field",
+    "drink": "barley tea",
+    "accent": "red umbrella",
+    "companion": "none",
+    "sleeve": "mustard-yellow",
+    "activity_chain": "carry seedling bundles, wade into the paddy, plant rows by hand, wash muddy hands in the channel",
+    "payoff": "neat green rows reflecting the sky"
+  },
+  {
+    "title": "Beachcombing and Grilling Corn",
+    "setting": "cloudy coast",
+    "main_ingredient": "corn and shells",
+    "main_food": "grilled corn",
+    "drink": "barley tea",
+    "accent": "red lantern",
+    "companion": "seagull",
+    "sleeve": "cream",
+    "activity_chain": "collect shells on the wet sand, build a small beach fire, grill corn, eat facing the sea",
+    "payoff": "charred corn close-up, waves behind"
+  },
+  {
+    "title": "Bamboo Shoot Digging",
+    "setting": "bamboo forest",
+    "main_ingredient": "bamboo shoots",
+    "main_food": "bamboo shoot rice",
+    "drink": "green tea",
+    "accent": "red basket",
+    "companion": "black cat",
+    "sleeve": "sage green",
+    "activity_chain": "spot a shoot tip, dig it out, peel the layers, slice and cook with rice",
+    "payoff": "steaming bamboo rice in a clay pot"
+  },
+  {
+    "title": "Persimmon Harvest and Drying",
+    "setting": "persimmon tree",
+    "main_ingredient": "persimmons",
+    "main_food": "dried persimmons",
+    "drink": "hojicha",
+    "accent": "orange persimmons",
+    "companion": "none",
+    "sleeve": "rust red",
+    "activity_chain": "pick persimmons with a pole, peel them, tie them on strings, hang them under the eaves",
+    "payoff": "rows of orange persimmons swaying"
+  },
+  {
+    "title": "Making Tofu from Soybeans",
+    "setting": "farmhouse kitchen",
+    "main_ingredient": "soybeans",
+    "main_food": "fresh tofu",
+    "drink": "miso soup",
+    "accent": "red cloth",
+    "companion": "white cat",
+    "sleeve": "cream",
+    "activity_chain": "soak and grind soybeans, boil the milk, curdle and press the tofu, slice the warm block",
+    "payoff": "wobbling fresh tofu close-up"
+  },
+  {
+    "title": "River Stone Skipping and Onigiri",
+    "setting": "village river",
+    "main_ingredient": "rice",
+    "main_food": "onigiri picnic",
+    "drink": "green tea",
+    "accent": "red picnic cloth",
+    "companion": "brown dog",
+    "sleeve": "navy",
+    "activity_chain": "shape onigiri, pack a basket, walk to the river, skip stones between bites",
+    "payoff": "onigiri held up, river sparkling"
+  },
+  {
+    "title": "Chopping Firewood for the Bath",
+    "setting": "wood shed",
+    "main_ingredient": "firewood",
+    "main_food": "wood-fired bath",
+    "drink": "ginger tea",
+    "accent": "red axe handle",
+    "companion": "black cat",
+    "sleeve": "mustard-yellow",
+    "activity_chain": "split logs, stack them, light the bath fire, steam rises over the wooden tub",
+    "payoff": "steam over the bath, cat on the warm lid"
+  },
+  {
+    "title": "Market Morning and Vegetable Curry",
+    "setting": "village market",
+    "main_ingredient": "market vegetables",
+    "main_food": "vegetable curry",
+    "drink": "barley tea",
+    "accent": "red market awning",
+    "companion": "none",
+    "sleeve": "cream",
+    "activity_chain": "choose vegetables at the stalls, carry the basket home, wash and chop, simmer curry",
+    "payoff": "curry rice steam close-up"
+  },
+  {
+    "title": "Snow Peas and the Garden Trellis",
+    "setting": "vegetable garden",
+    "main_ingredient": "snow peas",
+    "main_food": "stir-fried snow peas",
+    "drink": "miso soup",
+    "accent": "pink pea flowers",
+    "companion": "white cat",
+    "sleeve": "sage green",
+    "activity_chain": "tie vines to the trellis, pick flat green pods, snap the strings, quick stir-fry",
+    "payoff": "bright green peas in the pan"
+  },
+  {
+    "title": "Making Mochi with a Mortar",
+    "setting": "farmhouse yard",
+    "main_ingredient": "glutinous rice",
+    "main_food": "fresh mochi",
+    "drink": "green tea",
+    "accent": "red mortar cloth",
+    "companion": "black cat",
+    "sleeve": "cream",
+    "activity_chain": "steam the rice, pound it in the mortar, dust with starch, shape soft rounds",
+    "payoff": "stretchy mochi pull"
+  },
+  {
+    "title": "Catching Fireflies at Dusk",
+    "setting": "rice fields at dusk",
+    "main_ingredient": "fireflies",
+    "main_food": "firefly lantern evening",
+    "drink": "barley tea",
+    "accent": "red lantern",
+    "companion": "black cat",
+    "sleeve": "navy",
+    "activity_chain": "walk the paddy path at dusk, catch fireflies gently in a jar, watch them glow, release them",
+    "payoff": "jar of lights opening into the night"
+  },
+  {
+    "title": "Repairing the Garden Fence",
+    "setting": "vegetable garden",
+    "main_ingredient": "bamboo poles",
+    "main_food": "repaired fence and seedlings",
+    "drink": "herb tea",
+    "accent": "red flowers",
+    "companion": "brown dog",
+    "sleeve": "mustard-yellow",
+    "activity_chain": "find the broken fence, cut bamboo, tie new poles, plant seedlings along it",
+    "payoff": "straight fence, seedlings in a row"
+  },
+  {
+    "title": "Baking Bread in the Clay Oven",
+    "setting": "farmhouse yard",
+    "main_ingredient": "wheat dough",
+    "main_food": "rustic bread",
+    "drink": "hot milk",
+    "accent": "red oven cloth",
+    "companion": "none",
+    "sleeve": "cream",
+    "activity_chain": "knead dough, let it rise under cloth, shape the loaf, bake in the clay oven",
+    "payoff": "crackling crust, steam from the tear"
+  },
+  {
+    "title": "Washing Vegetables at the Spring",
+    "setting": "mountain spring",
+    "main_ingredient": "leafy greens",
+    "main_food": "greens with sesame",
+    "drink": "miso soup",
+    "accent": "red bucket",
+    "companion": "black cat",
+    "sleeve": "sage green",
+    "activity_chain": "harvest leafy greens, carry them to the spring, wash leaves in cold clear water, blanch and dress",
+    "payoff": "bright greens dripping spring water"
+  },
+  {
+    "title": "Kite Flying Over the Fields",
+    "setting": "open fields",
+    "main_ingredient": "paper kite",
+    "main_food": "kite flying",
+    "drink": "lemonade",
+    "accent": "red kite",
+    "companion": "brown dog",
+    "sleeve": "rust red",
+    "activity_chain": "build a paper kite, run along the field path, launch it, watch it climb over the village",
+    "payoff": "red kite high over green fields"
   }
 ]
