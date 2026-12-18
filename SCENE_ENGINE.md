@@ -8,7 +8,11 @@ STATE: what each shot does, and what its start frame must show.
 
 ## The one rule
 
-Every shot = ONE action, ONE locked camera, 1.2–3.3 seconds.
+Every shot = ONE action, ONE locked camera. Duration is FREE: the
+video does not need to be 36 seconds or 18 shots. Structure matters,
+not length. A story can be 12 shots or 24 shots, 20 seconds or 60.
+What must hold: cause-effect chain, one action per shot, start frame
+before the action, final meal hold.
 The start frame shows the state BEFORE the action completes:
 ingredient whole, hand just touching, pot empty, shrimp still gray.
 The video then performs exactly that one action and hard-cuts.
@@ -57,9 +61,10 @@ Never two actions in one shot. Never camera movement.
    board, pot rim. No establishing vista inside action shots.
 5. **Secondary motion only.** Ripples, steam, flame, drips, bubbling.
    Everything else is still. This is what keeps it from AI slop.
-6. **Timing.** Harvest shots 1.0–1.5s. Wash and cut 3s (three items,
-   same action repeated). Cooking 3–4s. Final hold 3s. Total 36s,
-   18 shots, average 2s.
+6. **Timing (flexible).** Harvest shots short, about 1–1.5s. Wash and
+   cut longer, about 3s (three items, same action repeated). Cooking
+   3–4s. Final hold about 3s. Total length follows the story, never
+   force a fixed duration or shot count.
 7. **Repetition with variation.** Wash eggplant, tomato, herbs in one
    shot. Cut three items in one shot. Same action, different item,
    no new camera. Efficient and calm.
@@ -106,3 +111,25 @@ Sheet rules:
 Cooking is the core. The opening lead-in rotates: fishing, harvesting,
 washing, foraging, market, garden. Ingredients and setting rotate via
 02_STORY_ENGINE.md so stories never repeat.
+
+
+## Animation method (how to animate each shot)
+
+- **Camera: NO zoom, NO pan, NO tilt, NO dolly, NO shake. Locked.**
+  The frame does not move at all. Only things inside the frame move.
+  Zoom of any kind is a reject.
+- **One action per clip.** Animate exactly the VIDEO DOES column:
+  hands enter from the edge, perform the action with real contact,
+  then hold or exit. Nothing else starts moving.
+- **Secondary motion only:** water ripples, steam curls, flame flicker,
+  drips, bubbling, leaf sway. Small and slow.
+- **State change must be visible:** raw to cooked color, whole to cut,
+  empty to full. Animate the change, do not cut to the result inside
+  the same shot.
+- **Hard cuts between shots.** No transitions, no morphing, no fade.
+  The next shot starts from the previous end state.
+- **Start frame is the first frame.** Feed the sheet panel as the
+  start frame image. The prompt describes only the one action and
+  the secondary motion. Never describe the next shot.
+- **Reject:** zoom, camera drift, morphing objects, extra hands,
+  changing counts, background coming alive, style drift.
