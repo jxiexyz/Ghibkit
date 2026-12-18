@@ -1,7 +1,7 @@
 {
   "anchor": "style/anchors/approved-fixed-style-sheet.webp",
   "anchor_status": "User approved 2026-12-18. The mushroom soup sheet is a new story generated in the Forest Stream reference style and approved by the user as the target look. The v5 orange-cut anchor is retired: too clean, flat and digital.",
-  "id": "simple-clean-cel-v6",
+  "id": "bold-line-close-crop-cel-v6-fixed",
   "negative_direction": "vista, panorama, sky, horizon, thin timid lines, plain flat elements without line detail, texture painterly detail, bright clean digital color, pastel, gradients, small hands, zoom, pan, morphing , 3D render, photorealistic, realistic texture, CGI, soft gradient digital painting , busy detailed background, foliage noise, leaf litter speckle, AI slop detail",
   "reference_sheet": "reference/forest-stream-24-keyframes.webp",
   "reference_usage": "Attach ALL authority images (reference/forest-stream-24-keyframes.webp, style/anchors/approved-mushroom-soup-sheet.webp, style/anchors/approved-berry-stream-frame.webp) as style references to every generation. Generate frames full size one by one and assemble the sheet with code; a direct 16-panel grid packs detail and reads busy. Text alone drifts into pastel illustration. Never write only a genre label. Inspect against the reference element by element and show the sheet for user verdict before video generation.",
