@@ -3,6 +3,7 @@
 A kit for a Muse agent to make cozy rainy-day anime videos with a consistent
 style, minimal AI-slop motion, and stories that do not repeat themselves.
 Style codename: `cozy-ghibli-detailed-v2`
+This style is MANDATORY for every video made with this kit.
 
 ## Workflow: only 3 steps. Do not overthink.
 

@@ -1,5 +1,9 @@
 # 01 Style Lock: cozy-ghibli-detailed-v2
 
+MANDATORY STYLE. This exact detailed hand-painted Ghibli look is required
+for every video made with this kit. No exceptions, no substitutions,
+no simplifying it into a cleaner or flatter style.
+
 Use this 100% in every image and every scene. Never change it between
 scenes, never change it between stories. Only the story content changes.
 Visual authority: `reference/shot-reference-16-keyframes.png`.
