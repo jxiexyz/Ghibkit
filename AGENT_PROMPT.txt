@@ -26,6 +26,9 @@ YOUR WORKFLOW IS ONLY 3 STEPS:
    One simple motion per scene. Generate 3-5 seconds, trim to the table
    duration, join with hard cuts, about 26 seconds total.
    Natural native clip audio only. Never add artificial sound effects.
+   After editing and joining, MANDATORY: mix audio/music-background-15pct.mp3
+   at exactly 15% volume under the natural audio, trimmed to the final
+   duration with gentle fades. This exact track in every video.
 
 BEFORE SENDING: check 05_QC_REJECT.md line by line.
 If the style drifts, the camera moves, a panel starts at the payoff,

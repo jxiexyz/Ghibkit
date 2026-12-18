@@ -61,8 +61,13 @@ Simplify the motion: one verb, one object, one clear direction.
   They sound fake.
 - Only gentle level-matching across cuts and tiny anti-click fades
   at the cut points.
-- Background music is allowed at 15% volume maximum, trimmed to the
-  final duration, gentle fade in and out, never covering the natural audio.
+- MANDATORY MUSIC: after the scenes are edited and joined into one
+  video, mix in `audio/music-background-15pct.mp3` at exactly 15%
+  volume under the natural audio. This exact track, every video,
+  no substitute. The file is about 100 seconds: trim it to the final
+  video duration, gentle fade in and out, never covering the
+  natural audio. A finished video without this music at 15%
+  is not finished.
 - No dialogue, no narration.
 - If the generated clips are completely silent, use one natural rain
   ambience bed running from start to finish. Still never add

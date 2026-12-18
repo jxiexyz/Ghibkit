@@ -41,6 +41,8 @@ If one point hits, fix only that scene. Do not redo everything.
 - [ ] There are black bars, a watermark, text, or a logo.
 - [ ] Artificial per-action sound effects sound synthesized,
       or the music covers the natural audio.
+- [ ] The mandatory music audio/music-background-15pct.mp3 is missing,
+      substituted, or not at 15% volume under the natural audio.
 - [ ] The story repeats a food or setting from the last 5 stories in the log.
 - [ ] There is no payoff: the food is never opened, cut, poured over,
       or lifted in the final scenes.

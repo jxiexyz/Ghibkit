@@ -43,3 +43,7 @@ reject list, fix only that scene. Do not redo everything.
   (rain, ripples, fire, steam, curtain). Nothing else moves.
 - No watermark, text, logo, face, full person, or black bars.
 - Natural native clip audio only. Never add artificial sound effects per action.
+- MANDATORY MUSIC: after editing and joining, mix
+  `audio/music-background-15pct.mp3` at exactly 15% volume under the
+  natural audio, trimmed to the final duration. This exact track,
+  every video, no substitute.
