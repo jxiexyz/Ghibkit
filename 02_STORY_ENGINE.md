@@ -1,61 +1,66 @@
-# 02 Story Engine: multi cerita, anti repetitif
+# 02 Story Engine: many stories, no repetition
 
-Tujuan: tiap video cerita baru, tapi rasa dan strukturnya sama.
-Yang dikunci itu style, kamera, dan ritmenya. Yang diganti itu ceritanya.
+Goal: every video is a new story, but the feeling and structure stay the same.
+Style, camera, and rhythm are locked. The story is what changes.
 
-## Cara pilih cerita, pilih satu cara saja
+## Picking a story, use one method only
 
-Cara cepat, pakai script:
+Fast method, run the script:
 
     python3 engine/pick_story.py
     python3 engine/pick_story.py --commit
 
-Script memilih satu seed cerita dari `engine/story_bank.json` yang makanan,
-setting, dan aksennya tidak dipakai di 5 cerita terakhir di
-`templates/rotation_log.csv`. `--commit` mencatat pilihan itu ke log
-supaya cerita berikutnya tidak mengulang.
+The script picks one story seed from `engine/story_bank.json` whose food,
+setting, and accent were not used in the last 5 stories in
+`templates/rotation_log.csv`. `--commit` records the pick in the log
+so the next story does not repeat it.
 
-Cara manual: baca log, pilih seed yang belum dipakai, tulis brief-nya
-pakai `templates/story_brief.md`.
+Manual method: read the log, pick an unused seed, write its brief
+with `templates/story_brief.md`.
 
-## Aturan anti repetitif
+## Anti-repetition rules
 
-- Dilarang mengulang makanan utama yang sama dalam 5 cerita terakhir.
-- Dilarang mengulang kombinasi setting + makanan yang pernah dipakai.
-- Ganti minimal 3 dari 5 ini tiap cerita: setting, bahan utama, makanan,
-  minuman, aksen warna/bunga, hewan pendamping, warna lengan sweater.
-- Opening jangan selalu sawah badai. Rotasi: sawah, kebun teh, sungai desa,
-  hutan bambu, pantai mendung, jalan desa, atap rumah, ladang bunga.
-- Payoff jangan selalu angkat makanan ke kamera. Rotasi: belah dua,
-  tarik mulur, tuang saus, tabur topping, uap naik, gigitan pertama
-  ditahan, sendok pertama diangkat. Tetap berhenti sebelum dimakan habis.
-- Catat tiap cerita yang sudah dibuat ke `templates/rotation_log.csv`.
-  Tanpa log, engine akan mengulang. Log itu ingatannya.
+- Never repeat the same main food within the last 5 stories.
+- Never repeat a setting + food combination that was already used.
+- Change at least 3 of these every story: setting, main ingredient, food,
+  drink, accent flower/color, companion animal, sweater sleeve color.
+- The opening is not always a stormy rice field. Rotate: rice fields,
+  tea fields, village river, bamboo forest, cloudy coast, village road,
+  farmhouse roof, flower meadow.
+- The payoff is not always lifting food to camera. Rotate: split in half,
+  stretchy pull, sauce pour, topping sprinkle, steam rising, first bite
+  held back, first spoon lifted. Always stop before it is eaten up.
+- Record every finished story in `templates/rotation_log.csv`.
+  Without the log, the engine repeats itself. The log is its memory.
 
-## Struktur cerita yang selalu sama
+## The structure never changes
 
-Total sekitar 22 detik, 16 scene, hard cut, durasi tidak rata 1,0-1,9 detik.
+About 22 seconds, 16 scenes, hard cuts, uneven durations of 1.0-1.9 seconds.
 
-- Scene 1-6, di luar: cuaca datang, aksen merah, bahan utama ditemukan/dipetik.
-- Scene 7-12, di dalam: bahan disiapkan, proses masak, perubahan wujud makanan.
-- Scene 13: napas. Jendela hujan, hewan pendamping, uap. Gerakan paling minim.
-- Scene 14-16, payoff: makanan dibuka/dipotong, minuman dituang,
-  close-up makanan diangkat. Berhenti sebelum habis dimakan.
+- Scenes 1-6, outside: weather arrives, red accent, main ingredient
+  is found or picked.
+- Scenes 7-12, inside: ingredient is prepared, cooking process,
+  the food transforms.
+- Scene 13: the breath. Rainy window, companion animal, steam.
+  The smallest motion in the video.
+- Scenes 14-16, payoff: food is opened or cut, drink is poured,
+  close-up of the food being lifted. Stop before it is eaten up.
 
-Sebab-akibat wajib nyambung: bahan yang dipetik di scene awal adalah bahan
-yang dimasak di tengah dan dimakan di akhir. Props yang sama muncul lagi
-minimal 3 kali biar 16 potongan cepat terasa satu cerita.
+Cause and effect must connect: the ingredient picked in the early scenes
+is the ingredient cooked in the middle and eaten at the end.
+The same props reappear at least 3 times so 16 fast cuts feel like one story.
 
-## Satu cerita = satu brief terkunci
+## One story = one locked brief
 
-Sebelum bikin sheet, kunci dulu di brief, tidak boleh berubah di tengah:
+Lock these in the brief before making the sheet. They never change midway:
 
-- Judul, setting, cuaca pembuka
-- Bahan utama dan jumlahnya, contoh tepat 3 stroberi, 1 daifuku hero
-- Makanan akhir dan minuman pendamping
-- Warna lengan sweater, hewan pendamping kalau ada
-- Rumah, jendela, landscape di luar jendela
-- Aksen merahnya apa: torii, jembatan, bunga, buah, payung, lampion
+- Title, setting, opening weather
+- Main ingredient and its exact count, for example exactly 3 strawberries,
+  1 hero daifuku
+- Final food and companion drink
+- Sweater sleeve color, companion animal if any
+- House, window, landscape outside the window
+- The red accent: torii, bridge, flower, fruit, umbrella, lantern
 
-Kalau brief belum terkunci, jangan generate sheet. Sheet yang berubah-ubah
-di tengah adalah sumber utama AI slop.
+If the brief is not locked, do not generate the sheet.
+A sheet that keeps changing midway is the main source of AI slop.

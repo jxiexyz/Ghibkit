@@ -1,52 +1,53 @@
-# 04 Generate Video: gerakan minim slop
+# 04 Generate the Video: minimal-slop motion
 
 ## Formula
 
-Kamera terkunci + satu gerakan simpel per scene + hard cut cepat.
-Kedalaman dibuat dari objek yang mendekat atau menjauh dari kamera,
-bukan kameranya yang bergerak.
+Locked camera + one simple motion per scene + fast hard cuts.
+Depth comes from objects moving toward or away from the camera,
+never from the camera moving.
 
-- Generate image-to-video 3-5 detik per scene dari panel sheet.
-- Potong bagian terbaiknya ke durasi tabel, 1,0-1,9 detik per scene.
-- Sambung hard cut semua. Tanpa dissolve, tanpa fade antar scene.
-- Total sekitar 22 detik, 16 scene.
-- Aksi penting atau dua tahap dikasih 1,7-1,9 detik.
-  Insert cepat cukup sekitar 1,0 detik. Durasi tidak rata itu disengaja.
+- Generate image-to-video, 3-5 seconds per scene, from the sheet panel.
+- Trim the best part to the table duration, 1.0-1.9 seconds per scene.
+- Join everything with hard cuts. No dissolve, no fade between scenes.
+- About 22 seconds total, 16 scenes.
+- Important or two-stage actions get 1.7-1.9 seconds.
+  Quick inserts get about 1.0 second. Uneven durations are deliberate.
 
-## Gerakan yang boleh, pilih SATU per scene
+## Allowed motions, pick ONE per scene
 
-Awan bergulung, daun beterbangan, hujan turun, tetes jatuh riak meluas,
-bunga goyang tipis, tangan memetik, tangan memotong, menuang, mengaduk
-pelan, melipat, mendorong loyang, menarik loyang, api berkedip,
-warna makanan berubah matang, uap naik, tirai goyang, hewan berjalan
-pendek atau berkedip, makanan diangkat mendekati kamera.
+Clouds rolling, leaves blowing, rain falling, a drip falling and ripples
+expanding, a flower swaying slightly, a hand picking, a hand cutting,
+pouring, stirring slowly, folding, pushing a tray in, pulling a tray out,
+fire flickering, food changing color as it bakes, steam rising,
+a curtain swaying, an animal walking a short distance or blinking,
+food being lifted toward the camera.
 
-Gerakan latar kecil boleh jalan terus di bawah aksi utama:
-hujan, riak, api, uap, awan, tirai. Itu saja.
+One small background motion may run under the main action:
+rain, ripples, fire, steam, clouds, curtain. That is all.
 
-## Gerakan yang dilarang, ini sumber AI slop
+## Forbidden motions, this is where AI slop comes from
 
-- Kamera bergerak dalam bentuk apa pun: pan, tilt, zoom, dolly,
-  tracking, handheld, push-in.
-- Dua aksi utama dalam satu scene.
-- Objek berubah wujud, meleleh, bertambah, berkurang, atau berganti warna
-  selain perubahan matang yang memang direncanakan.
-- Tangan bertambah, jari berubah jumlah, tangan tembus objek.
-- Orang, wajah, atau hewan baru muncul di tengah scene.
-- Gerakan cepat, berputar, melompat, atau melawan gravitasi.
-- Background berubah bentuk, jendela bergeser, landscape berganti.
+- Any camera movement: pan, tilt, zoom, dolly, tracking, handheld, push-in.
+- Two main actions in one scene.
+- Objects morphing, melting, appearing, disappearing, or changing color,
+  other than the planned baking transformation.
+- Extra hands, changing finger counts, hands passing through objects.
+- A person, face, or new animal appearing mid-scene.
+- Fast, spinning, jumping, or anti-gravity motion.
+- The background changing shape, the window shifting,
+  the landscape becoming a different place.
 
-Kalau model mulai halu, jangan tambah prompt panjang. Sederhanakan
-gerakannya: satu kata kerja, satu objek, arah yang jelas.
+If the model starts hallucinating, do not write a longer prompt.
+Simplify the motion: one verb, one object, one clear direction.
 
-## Template prompt video per scene
+## Per-scene video prompt template
 
     Animate this exact start frame in cozy-rainy-iyashikei-cel-v1 style.
     Locked-off static camera, no zoom, no pan, no camera movement.
     The scene begins in the BEFORE state shown in the frame.
-    Only this motion: [SATU GERAKAN, contoh: the knife slowly cuts
+    Only this motion: [ONE MOTION, for example: the knife slowly cuts
     through the whole cake and the two halves separate slightly].
-    Secondary motion only: [hujan / riak / api / uap / tirai].
+    Secondary motion only: [rain / ripples / fire / steam / curtain].
     Keep the same clean cel shading, same colors, same composition,
     same hands and sleeve color, same number of objects.
     No new objects, no face, no text, no watermark, no morphing,
@@ -54,22 +55,22 @@ gerakannya: satu kata kerja, satu objek, arah yang jelas.
 
 ## Audio
 
-- Pakai audio natural bawaan klip/video sebagai suara utama:
-  angin, hujan, ruangan, suara aksi yang memang ada di klipnya.
-- Jangan tambah efek suara buatan atau sintetis per aksi di post.
-  Kedengeran dibuat-buat.
-- Cukup level-matching lembut antar cut dan fade sangat pendek
-  di batas cut biar tidak klik atau lompat volume.
-- Musik background boleh, maksimal 15% volume, trim ke durasi final,
-  fade in/out halus, jangan menutupi audio natural.
-- Tanpa dialog, tanpa narasi.
-- Kalau klip hasil generate bisu total, pakai satu bed ambience hujan
-  natural yang jalan terus dari awal sampai akhir. Tetap jangan
-  menambahkan efek aksi buatan satu per satu.
+- Use the natural native audio of the clips as the main sound:
+  wind, rain, room tone, and the action sounds already in the clip.
+- Never add artificial or synthesized sound effects per action in post.
+  They sound fake.
+- Only gentle level-matching across cuts and tiny anti-click fades
+  at the cut points.
+- Background music is allowed at 15% volume maximum, trimmed to the
+  final duration, gentle fade in and out, never covering the natural audio.
+- No dialogue, no narration.
+- If the generated clips are completely silent, use one natural rain
+  ambience bed running from start to finish. Still never add
+  artificial per-action effects one by one.
 
-## Rakit final
+## Final assembly
 
-- Satu file video final yang sudah disatukan, bukan per bagian.
-- 16:9 full-frame, tanpa black bar, tanpa watermark, tanpa teks.
-- Cek durasi total, jumlah scene 16, background terkunci,
-  style sama, hujan nyambung, audio natural kedengeran di atas musik.
+- One joined finished video file, never separate parts.
+- 16:9 full-frame, no black bars, no watermark, no text.
+- Verify: about 22 seconds, 16 scenes, locked backgrounds,
+  identical style, rain continuity, natural audio audible above the music.

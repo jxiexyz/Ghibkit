@@ -1,6 +1,6 @@
 [
   {
-    "title": "Castella Madu di Rumah Kayu",
+    "title": "Honey Castella at the Wooden House",
     "setting": "rice fields",
     "main_ingredient": "honey",
     "main_food": "castella cake",
@@ -10,7 +10,7 @@
     "sleeve": "cream"
   },
   {
-    "title": "Dorayaki di Kebun Teh",
+    "title": "Dorayaki in the Tea Fields",
     "setting": "tea fields",
     "main_ingredient": "azuki beans",
     "main_food": "dorayaki",
@@ -20,7 +20,7 @@
     "sleeve": "mustard-yellow"
   },
   {
-    "title": "Taiyaki di Sungai Desa",
+    "title": "Taiyaki by the Village River",
     "setting": "village river",
     "main_ingredient": "custard",
     "main_food": "taiyaki",
@@ -30,7 +30,7 @@
     "sleeve": "sage green"
   },
   {
-    "title": "Onigiri Bakar Miso",
+    "title": "Grilled Miso Onigiri",
     "setting": "bamboo forest",
     "main_ingredient": "rice and miso",
     "main_food": "grilled onigiri",
@@ -40,7 +40,7 @@
     "sleeve": "navy"
   },
   {
-    "title": "Sup Labu di Ladang",
+    "title": "Pumpkin Soup at the Field",
     "setting": "pumpkin field",
     "main_ingredient": "pumpkin",
     "main_food": "pumpkin soup",
@@ -50,7 +50,7 @@
     "sleeve": "cream"
   },
   {
-    "title": "Pai Apel di Kebun Apel",
+    "title": "Apple Pie in the Orchard",
     "setting": "apple orchard",
     "main_ingredient": "apples",
     "main_food": "apple pie",
@@ -60,7 +60,7 @@
     "sleeve": "rust red"
   },
   {
-    "title": "Roti Kayu Manis di Jalan Desa",
+    "title": "Cinnamon Rolls on the Village Road",
     "setting": "village road",
     "main_ingredient": "cinnamon",
     "main_food": "cinnamon rolls",
@@ -70,7 +70,7 @@
     "sleeve": "mustard-yellow"
   },
   {
-    "title": "Puding Karamel di Teras",
+    "title": "Caramel Pudding on the Porch",
     "setting": "farmhouse porch",
     "main_ingredient": "eggs and milk",
     "main_food": "caramel pudding",
@@ -80,7 +80,7 @@
     "sleeve": "sage green"
   },
   {
-    "title": "Ubi Bakar dan Teh Jahe",
+    "title": "Roasted Sweet Potato and Ginger Tea",
     "setting": "sweet potato field",
     "main_ingredient": "sweet potatoes",
     "main_food": "roasted sweet potato",
@@ -90,7 +90,7 @@
     "sleeve": "cream"
   },
   {
-    "title": "Dango Mitarashi di Hutan Bambu",
+    "title": "Mitarashi Dango in the Bamboo Forest",
     "setting": "bamboo forest",
     "main_ingredient": "rice flour",
     "main_food": "mitarashi dango",
@@ -100,7 +100,7 @@
     "sleeve": "navy"
   },
   {
-    "title": "Anmitsu di Kebun Jeruk",
+    "title": "Anmitsu in the Citrus Grove",
     "setting": "citrus grove",
     "main_ingredient": "mandarin oranges",
     "main_food": "anmitsu",
@@ -110,7 +110,7 @@
     "sleeve": "cream"
   },
   {
-    "title": "Sup Miso Tahu Pagi Hujan",
+    "title": "Tofu Miso Soup on a Rainy Morning",
     "setting": "rice fields",
     "main_ingredient": "tofu and wakame",
     "main_food": "miso soup",
@@ -120,7 +120,7 @@
     "sleeve": "sage green"
   },
   {
-    "title": "Kari Sayur di Rumah Kebun",
+    "title": "Vegetable Curry at the Garden House",
     "setting": "vegetable garden",
     "main_ingredient": "carrots and potatoes",
     "main_food": "vegetable curry rice",
@@ -130,7 +130,7 @@
     "sleeve": "mustard-yellow"
   },
   {
-    "title": "Pancake Madu di Padang Bunga",
+    "title": "Honey Pancakes in the Flower Meadow",
     "setting": "flower meadow",
     "main_ingredient": "honey and berries",
     "main_food": "pancakes",
@@ -140,7 +140,7 @@
     "sleeve": "cream"
   },
   {
-    "title": "Kue Beras Kukus Yuzu",
+    "title": "Steamed Yuzu Rice Cakes",
     "setting": "citrus grove",
     "main_ingredient": "yuzu",
     "main_food": "steamed rice cakes",
@@ -150,7 +150,7 @@
     "sleeve": "sage green"
   },
   {
-    "title": "Selai Yuzu dan Roti Panggang",
+    "title": "Yuzu Jam Toast",
     "setting": "citrus grove",
     "main_ingredient": "yuzu",
     "main_food": "yuzu jam toast",
@@ -160,7 +160,7 @@
     "sleeve": "rust red"
   },
   {
-    "title": "Coklat Panas di Rumah Salju Ringan",
+    "title": "Hot Chocolate at the Light-Snow House",
     "setting": "pine forest",
     "main_ingredient": "cocoa",
     "main_food": "hot chocolate with marshmallow",
@@ -170,7 +170,7 @@
     "sleeve": "cream"
   },
   {
-    "title": "Sup Jagung di Ladang Jagung",
+    "title": "Corn Soup at the Corn Field",
     "setting": "corn field",
     "main_ingredient": "corn",
     "main_food": "corn soup",
@@ -180,7 +180,7 @@
     "sleeve": "mustard-yellow"
   },
   {
-    "title": "Gyoza Sayur di Dapur Desa",
+    "title": "Vegetable Gyoza in the Village Kitchen",
     "setting": "vegetable garden",
     "main_ingredient": "cabbage",
     "main_food": "vegetable gyoza",
@@ -190,7 +190,7 @@
     "sleeve": "navy"
   },
   {
-    "title": "Takoyaki di Pantai Mendung",
+    "title": "Takoyaki on the Cloudy Coast",
     "setting": "cloudy coast",
     "main_ingredient": "octopus and batter",
     "main_food": "takoyaki",
@@ -200,7 +200,7 @@
     "sleeve": "cream"
   },
   {
-    "title": "Korokke Kentang di Ladang",
+    "title": "Potato Korokke at the Field",
     "setting": "potato field",
     "main_ingredient": "potatoes",
     "main_food": "potato korokke",
@@ -210,7 +210,7 @@
     "sleeve": "sage green"
   },
   {
-    "title": "Cream Stew di Rumah Hutan",
+    "title": "Cream Stew at the Forest House",
     "setting": "cedar forest",
     "main_ingredient": "mushrooms and carrots",
     "main_food": "cream stew",
@@ -220,7 +220,7 @@
     "sleeve": "cream"
   },
   {
-    "title": "Zenzai Kacang Merah",
+    "title": "Red Bean Zenzai",
     "setting": "rice fields",
     "main_ingredient": "azuki beans",
     "main_food": "zenzai with mochi",
@@ -230,7 +230,7 @@
     "sleeve": "mustard-yellow"
   },
   {
-    "title": "Roti Susu di Peternakan Kecil",
+    "title": "Milk Bread at the Small Farm",
     "setting": "small farm",
     "main_ingredient": "milk",
     "main_food": "milk bread",

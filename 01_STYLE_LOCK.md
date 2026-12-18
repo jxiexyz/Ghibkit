@@ -1,7 +1,7 @@
 # 01 Style Lock: cozy-rainy-iyashikei-cel-v1
 
-Pakai 100% di setiap gambar dan setiap scene. Jangan berubah antar scene,
-jangan berubah antar cerita. Yang boleh berubah cuma isi ceritanya.
+Use this 100% in every image and every scene. Never change it between
+scenes, never change it between stories. Only the story content changes.
 
 ## Style
 
@@ -13,10 +13,10 @@ shadow tone. Thin clean dark-brown outlines. Soft diffused overcast light,
 no hard shadows. Medium saturation, never neon. Very little micro-detail.
 No gritty texture anywhere.
 
-## Detail per elemen, ini kuncinya, jangan diskip
+## Detail level per element, this is the key, do not skip
 
-Bagian ini yang bikin style-nya nempel. Tanpa ini hasilnya jadi anime generik
-dan rumput, air, daunnya meleset semua.
+This section is what makes the style land. Without it the result becomes
+generic anime and the grass, water, and leaves all miss.
 
 - Grass and crop plants: simple flat green clumps with a few large readable
   blades, one darker green shadow shape, no tiny individual leaves,
@@ -44,23 +44,24 @@ dan rumput, air, daunnya meleset semua.
 - Fire and embers: simple orange-yellow flame shapes with soft glow over
   flat dark charcoal shapes.
 
-## Palet, pakai hex ini
+## Palette, use these hex values
 
 - Storm cloud slate #334A56, pale grey sky #8FA3AD
 - Field green #59B83A, deep forest green #174F43
 - Vermilion accent #C63A2A, flower accent purple #6C4FD8 or blue #7FA8E8
   or camellia red #D93A4E
 - Fire orange #F2A541, golden-brown food #B96A2B, wood and cream #E8C39A
-- Aturan: luar dingin slate + hijau jenuh, satu aksen merah kecil.
-  Dalam hangat amber, kayu madu, api oranye.
+- Rule: cold slate and saturated green outside, one small red accent.
+  Warm amber, honey wood, and orange fire inside.
 
-## Kamera dan komposisi
+## Camera and composition
 
 Locked-off static camera, no zoom, no pan, no camera movement.
-One scene, one simple action. Rumah, jendela, landscape di luar jendela,
-dan tangan yang sama di semua scene dalam satu cerita.
-Ukuran shot berganti wide / medium / close-up biar tidak monoton.
-Komposisi sering simetris di tengah biar langsung kebaca dalam 1 detik.
+One scene, one simple action. Same house, same window, same landscape
+outside the window, and same hands across all scenes of one story.
+Shot sizes keep changing, wide / medium / close-up, so it never feels flat.
+Compositions are often symmetrical and centered so they read instantly
+within about 1 second.
 
 ## Negative prompt
 

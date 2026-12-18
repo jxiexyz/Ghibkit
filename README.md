@@ -1,39 +1,41 @@
-# Kit Cozy Rainy Iyashikei Cel
+# Cozy Rainy Iyashikei Cel Kit
 
-Kit buat agent Muse bikin video cozy rainy day anime yang style-nya konsisten,
-gerakannya minim AI slop, dan ceritanya tidak itu-itu saja.
+A kit for a Muse agent to make cozy rainy-day anime videos with a consistent
+style, minimal AI-slop motion, and stories that do not repeat themselves.
 Style codename: `cozy-rainy-iyashikei-cel-v1`
 
-## Workflow, cuma 3 langkah. Jangan overthink.
+## Workflow: only 3 steps. Do not overthink.
 
-1. **Pilih cerita** pakai `02_STORY_ENGINE.md` atau jalankan `engine/pick_story.py`.
-   Satu cerita baru, jangan ulang makanan/setting yang baru dipakai.
-2. **Bikin sheet dulu, 16 panel.** Ikuti `03_SHEET_16.md`.
-   Setiap panel adalah keadaan SEBELUM aksi. Belum dipotong, belum dituang,
-   belum matang, belum dibuka. Aksi terjadi di video, bukan di sheet.
-3. **Generate videonya** per scene dari panel sheet, ikuti `04_VIDEO_GENERATE.md`.
-   Kamera diam total, satu gerakan simpel per scene, hard cut, total sekitar 22 detik.
+1. **Pick a story** with `02_STORY_ENGINE.md` or run `engine/pick_story.py`.
+   One new story. Never repeat a food or setting that was just used.
+2. **Make the sheet first, 16 panels.** Follow `03_SHEET_16.md`.
+   Every panel is the state BEFORE the action. Not cut yet, not poured yet,
+   not baked yet, not opened yet. The action happens in the video, not the sheet.
+3. **Generate the video** scene by scene from the sheet panels,
+   following `04_VIDEO_GENERATE.md`. Locked camera, one simple motion
+   per scene, hard cuts, about 22 seconds total.
 
-Sebelum kirim hasil, cek `05_QC_REJECT.md`. Kalau ada satu saja yang kena
-daftar reject, perbaiki scene itu saja, jangan ulang semua.
+Before sending the result, check `05_QC_REJECT.md`. If anything hits the
+reject list, fix only that scene. Do not redo everything.
 
-## Urutan baca buat agent
+## Reading order for the agent
 
-1. `AGENT_PROMPT.txt` - tempel ini sebagai instruksi utama agent.
-2. `01_STYLE_LOCK.md` - style, palet, detail per elemen. Tidak boleh berubah.
-3. `02_STORY_ENGINE.md` - cara pilih cerita baru yang tidak repetitif.
-4. `03_SHEET_16.md` - cara bikin sheet 16 panel yang konsisten.
-5. `04_VIDEO_GENERATE.md` - prompt video per scene, audio, rakit final.
-6. `05_QC_REJECT.md` - checklist tolak hasil yang slop/halu.
+1. `AGENT_PROMPT.txt` - paste this as the agent's main instruction.
+2. `01_STYLE_LOCK.md` - style, palette, detail level per element. Never changes.
+3. `02_STORY_ENGINE.md` - how to pick a new story that is not repetitive.
+4. `03_SHEET_16.md` - how to make a consistent 16-panel sheet.
+5. `04_VIDEO_GENERATE.md` - per-scene video prompts, audio, final assembly.
+6. `05_QC_REJECT.md` - reject checklist for slop and hallucination.
 
-## Aturan yang tidak bisa ditawar
+## Non-negotiable rules
 
-- Style sama persis di semua scene dan semua cerita. Yang berubah cuma ceritanya.
-- Kamera diam total. No pan, tilt, zoom, dolly, tracking, handheld.
-  Background awal dan akhir scene sama persis, geser 0 pixel.
-- Panel sheet = sebelum aksi. Kue masih utuh sebelum dipotong.
-  BUKAN sudah terpotong. Teh belum dituang. Adonan belum matang.
-- Satu scene satu gerakan utama, plus satu gerakan kecil latar
-  (hujan, riak, api, uap, tirai). Tidak ada gerakan lain.
-- Tanpa watermark, teks, logo, wajah, orang utuh, black bar.
-- Audio natural bawaan klip. Jangan tambah efek suara buatan per aksi.
+- The style is identical in every scene and every story. Only the story changes.
+- The camera is totally locked. No pan, tilt, zoom, dolly, tracking, handheld.
+  The background in the first and last frame of a scene is identical, 0px shift.
+- A sheet panel is the state before the action. The cake is still whole
+  before it is cut. NOT already cut. The tea is not poured yet.
+  The dough is not baked yet.
+- One scene, one main motion, plus one small background motion
+  (rain, ripples, fire, steam, curtain). Nothing else moves.
+- No watermark, text, logo, face, full person, or black bars.
+- Natural native clip audio only. Never add artificial sound effects per action.

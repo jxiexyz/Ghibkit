@@ -1,37 +1,41 @@
-# 05 QC Reject: tolak kalau ada satu saja
+# 05 QC Reject: reject if even one box is true
 
-Cek sheet dulu sebelum generate video. Cek video sebelum kirim.
-Kalau kena satu poin, perbaiki scene itu saja, jangan ulang semua.
+Check the sheet before generating video. Check the video before sending.
+If one point hits, fix only that scene. Do not redo everything.
 
-## Reject sheet
+## Reject the sheet if
 
-- [ ] Ada panel yang sudah di hasil akhir: kue sudah terpotong,
-      teh sudah dituang, makanan sudah matang, buah sudah dipetik.
-- [ ] Style meleset: rumput detail foto, air refleksi realistis,
-      daun penuh tetes, hujan rapat, tekstur gritty, warna neon.
-- [ ] Rumah, jendela, landscape, tangan, atau warna lengan berubah antar panel.
-- [ ] Jumlah props berubah: buah, makanan hero, cangkir, hewan.
-- [ ] Ada wajah, orang utuh, teks, nomor, logo, watermark di sheet bersih.
-- [ ] Panel tidak jelas gerakan berikutnya apa.
+- [ ] Any panel is already at the end result: cake already cut,
+      tea already poured, food already baked, fruit already picked.
+- [ ] The style misses: photographic grass detail, realistic water
+      reflections, droplet-covered leaves, dense rain, gritty texture,
+      neon colors.
+- [ ] House, window, landscape, hands, or sleeve color change between panels.
+- [ ] Prop counts change: fruit, hero food, cups, animals.
+- [ ] A face, full person, text, numbers, logo, or watermark
+      appears on the clean sheet.
+- [ ] A panel does not make the next motion obvious.
 
-## Reject video per scene
+## Reject a video scene if
 
-- [ ] Kamera bergerak: pan, tilt, zoom, dolly, goyang. Background bergeser.
-- [ ] Aksi sudah selesai di frame pertama, tidak ada transformasi.
-- [ ] Lebih dari satu aksi utama, atau gerakan terlalu cepat/rame.
-- [ ] Objek morphing, meleleh, bertambah, berkurang, tembus tangan.
-- [ ] Jari berubah, tangan bertambah, wajah/orang/hewan baru muncul.
-- [ ] Warna atau style drift dari sheet: hijau jadi neon, interior jadi dingin,
-      shading jadi realistis atau flat vector.
-- [ ] Hujan berhenti atau muncul tanpa sebab di tengah cerita.
-- [ ] Durasi scene meleset jauh dari tabel, atau ada transisi dissolve/fade.
+- [ ] The camera moves: pan, tilt, zoom, dolly, shake. Background shifts.
+- [ ] The action is already finished in the first frame,
+      so nothing transforms.
+- [ ] There is more than one main action, or the motion is too fast or busy.
+- [ ] Objects morph, melt, appear, disappear, or pass through hands.
+- [ ] Fingers change, hands multiply, a face, person, or new animal appears.
+- [ ] Color or style drifts from the sheet: green turns neon,
+      the interior turns cold, shading turns realistic or flat-vector.
+- [ ] Rain stops or starts for no reason mid-story.
+- [ ] The scene duration misses the table badly,
+      or there is a dissolve or fade transition.
 
-## Reject final
+## Reject the final video if
 
-- [ ] Total durasi bukan sekitar 22 detik, scene bukan 16.
-- [ ] Ada black bar, watermark, teks, logo.
-- [ ] Audio efek buatan per aksi kedengeran sintetis,
-      atau musik menutupi audio natural.
-- [ ] Cerita mengulang makanan/setting dari 5 cerita terakhir di log.
-- [ ] Payoff tidak ada: makanan tidak pernah dibuka, dipotong,
-      dituang, atau diangkat di scene akhir.
+- [ ] Total duration is not about 22 seconds, or scenes are not 16.
+- [ ] There are black bars, a watermark, text, or a logo.
+- [ ] Artificial per-action sound effects sound synthesized,
+      or the music covers the natural audio.
+- [ ] The story repeats a food or setting from the last 5 stories in the log.
+- [ ] There is no payoff: the food is never opened, cut, poured over,
+      or lifted in the final scenes.

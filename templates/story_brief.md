@@ -1,17 +1,17 @@
 # Story Brief
 
-- Judul:
+- Title:
 - Setting:
-- Cuaca pembuka:
-- Aksen merah:
-- Bahan utama dan jumlahnya:
-- Makanan akhir (hero, jumlahnya):
-- Minuman pendamping:
-- Warna lengan sweater:
-- Hewan pendamping:
-- Rumah dan jendela:
-- Landscape di luar jendela:
-- Payoff scene 14-16:
+- Opening weather:
+- Red accent:
+- Main ingredient and exact count:
+- Final food (hero, exact count):
+- Companion drink:
+- Sweater sleeve color:
+- Companion animal:
+- House and window:
+- Landscape outside the window:
+- Payoff, scenes 14-16:
 
-Cek rotation_log.csv dulu. Makanan, setting, dan aksen ini
-tidak boleh sama dengan 5 cerita terakhir.
+Check rotation_log.csv first. This food, setting, and accent
+must not match any of the last 5 stories.

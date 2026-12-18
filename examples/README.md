@@ -1,12 +1,12 @@
-# Contoh yang sudah ada, jangan diulang persis
+# Existing examples, do not repeat them as-is
 
-Dua cerita ini contoh struktur dan style yang benar.
-Pakai sebagai referensi rasa, bukan buat dicopy ceritanya.
+These two stories show the right structure and style.
+Use them as a reference for the feeling, not as stories to copy.
 
-- Mochi Bakar di Desa Teh: kebun teh, camellia, hibachi, mochi bakar,
-  hojicha, lengan mustard-yellow. Sheet ada di reference/.
-- Ichigo Daifuku di Sore Hujan: sawah, stroberi, daifuku, teh hijau,
-  kucing hitam, lengan krem, audio natural, start frame sebelum aksi.
-  Sheet ada di reference/.
+- Grilled Mochi in the Tea Village: tea fields, camellia, hibachi,
+  grilled mochi, hojicha, mustard-yellow sleeves. Sheet in reference/.
+- Ichigo Daifuku on a Rainy Afternoon: rice fields, strawberries,
+  daifuku, green tea, black cat, cream sleeves, natural audio,
+  start frames before the action. Sheet in reference/.
 
-Cerita berikutnya wajib ganti makanan, setting, dan aksen dari dua ini.
+The next story must change the food, setting, and accent from both of these.

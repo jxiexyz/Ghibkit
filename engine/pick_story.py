@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Pilih satu cerita baru yang tidak mengulang 5 cerita terakhir.
+"""Pick one new story that does not repeat the last 5 stories.
 
-Pakai:
+Usage:
     python3 engine/pick_story.py
     python3 engine/pick_story.py --seed 7
     python3 engine/pick_story.py --commit
@@ -24,7 +24,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--seed", type=int, default=None)
     ap.add_argument("--commit", action="store_true",
-                    help="catat pilihan ke rotation_log.csv")
+                    help="record the pick in rotation_log.csv")
     args = ap.parse_args()
 
     bank = json.load(open(BANK))
@@ -41,7 +41,7 @@ def main():
     if not candidates:
         candidates = [s for s in bank if s["title"].lower() not in used_title]
     if not candidates:
-        print("Semua seed sudah dipakai. Tambah seed baru ke story_bank.json.")
+        print("All seeds are used. Add new seeds to story_bank.json.")
         sys.exit(1)
 
     rng = random.Random(args.seed)
@@ -49,18 +49,18 @@ def main():
 
     print("# Story Brief")
     print()
-    print(f"- Judul: {pick['title']}")
+    print(f"- Title: {pick['title']}")
     print(f"- Setting: {pick['setting']}")
-    print(f"- Bahan utama: {pick['main_ingredient']}")
-    print(f"- Makanan akhir: {pick['main_food']}")
-    print(f"- Minuman pendamping: {pick['drink']}")
-    print(f"- Aksen merah: {pick['accent']}")
-    print(f"- Hewan pendamping: {pick['companion']}")
-    print(f"- Warna lengan sweater: {pick['sleeve']}")
+    print(f"- Main ingredient: {pick['main_ingredient']}")
+    print(f"- Final food: {pick['main_food']}")
+    print(f"- Companion drink: {pick['drink']}")
+    print(f"- Red accent: {pick['accent']}")
+    print(f"- Companion animal: {pick['companion']}")
+    print(f"- Sweater sleeve color: {pick['sleeve']}")
     print()
-    print("Langkah berikutnya: bikin sheet 16 panel, tiap panel keadaan")
-    print("SEBELUM aksi, mengikuti 03_SHEET_16.md. Lalu generate video")
-    print("per scene mengikuti 04_VIDEO_GENERATE.md.")
+    print("Next step: make the 16-panel sheet, every panel in the state")
+    print("BEFORE the action, following 03_SHEET_16.md. Then generate")
+    print("the video scene by scene following 04_VIDEO_GENERATE.md.")
 
     if args.commit:
         new = not os.path.exists(LOG)
@@ -73,7 +73,7 @@ def main():
                              pick["setting"], pick["main_food"], pick["drink"],
                              pick["accent"], pick["companion"], pick["sleeve"]])
         print()
-        print(f"Tercatat ke {LOG}")
+        print(f"Recorded in {LOG}")
 
 if __name__ == "__main__":
     main()
