@@ -1,10 +1,10 @@
-# Ghibkit — Reference-to-Animation Pipeline v5
+# Ghibkit — Reference-to-Animation Pipeline v6
 
-A practical two-mode workflow for cinematic cozy hand-drawn animation. Reference analysis preserves actual source keyframes; original stories default to the user-approved traditional-cel-v5 visual anchor. A shot is a camera setup/time segment; a keyframe is a moment in a shot. They are NOT interchangeable.
+A practical two-mode workflow for cinematic cozy hand-drawn animation. Reference analysis preserves actual source keyframes; original stories use the mandatory v6 simple-clean-cel style approved by the user on 2026-12-18. A shot is a camera setup/time segment; a keyframe is a moment in a shot. They are NOT interchangeable.
 
 ## Start here
 
-Read `AGENT_PROMPT.txt`, then `01_STYLE_LOCK.md`, `02_STORY_ENGINE.md`, `03_SHEET_16.md` (the name is legacy; the sheet is adaptive), `04_VIDEO_GENERATE.md` and `05_QC_REJECT.md`. Existing story rotation utilities remain available in the Git repo; they provide ideas, not a forced plot.
+Read `AGENT_PROMPT.txt`, then `STYLE_ANALYSIS.md` (full copy spec of the reference video), then `01_STYLE_LOCK.md`, `02_STORY_ENGINE.md`, `03_SHEET_16.md` (the name is legacy; the sheet is adaptive), `04_VIDEO_GENERATE.md` and `05_QC_REJECT.md`. Existing story rotation utilities remain available in the Git repo; they provide ideas, not a forced plot.
 
 ### Mode A — analyze a supplied reference video
 
@@ -26,7 +26,7 @@ If using the public GitHub repo, supply your own authorized `examples/reference_
 
 ### Mode B — make a NEW story
 
-**Default visual style: traditional-cel-v5.** [View the approved original frame](style/anchors/approved-orange-cut.webp). It anchors thin organic lines, flat peach/tan cel shading, controlled hand-drawn material detail, and painted blue-green depth. The full rule is in [style/profile.json](style/profile.json). Generate a single original proof frame first, with the actual anchor as a style-only image input. Do not treat the orange-cut example as a universal START frame. The prompt command copies the anchor and writes `style_inputs.json` so generation agents have a concrete reference rather than a style name alone. The manifest's `style` describes story-specific color/lighting and remains subordinate to the approved drawing technique. Explicitly use `"style_profile": "custom"` only for an intentional user-requested departure.
+**MANDATORY STYLE v6: bold-line close-crop cel, dark muted grade.** The user hates over-detailed images. Foreground is flat two-tone cel with BOLD dark brown-black outlines on every form; background is hand-painted gouache in large layered shapes; every element carries drawn line curves, no plain flat element. Never detailed painterly, never flat vector, never pastel. Attach ALL authority images to every generation: [Forest Stream reference sheet](reference/forest-stream-24-keyframes.webp) and [approved mushroom soup sheet](style/anchors/approved-mushroom-soup-sheet.webp). Full rules in [01_STYLE_LOCK.md](01_STYLE_LOCK.md) and [style/profile.json](style/profile.json). The v5 orange-cut anchor is retired.
 
 ```bash
 python kit.py validate examples/original_garden/manifest.json

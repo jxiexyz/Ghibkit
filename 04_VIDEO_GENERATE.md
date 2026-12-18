@@ -32,3 +32,21 @@ unprompted transitions, frozen slideshow or morphing.
 Prefer direct purposeful cuts. Match action direction and next shot's state. Preserve aspect without black bars and join consistently encoded clips. Review sound synchronization. Native natural audio is preferred; use subtle ambience and optional appropriate action sound only if needed, not invented source observations. Existing kit music `audio/music-background-15pct.mp3` at 15% is the final-video default when available and authorized, unless user asks otherwise; keep under ambience. No narration unless requested. Avoid claiming final audio or render exists if only prompts were delivered.
 
 Deliver one joined video if requested/actually generated, otherwise the reference sheet and detailed prompt. Do not present a generated storyboard as a rendered animation.
+
+## Mandatory music mix, exact command
+
+After joining the scenes into `joined.mp4` (natural audio already in it),
+the kit track `audio/music-background-15pct.mp3` MUST be mixed at exactly
+15%. Do not improvise the filter: `amix` normalizes by default and would
+also lower the natural audio, so `normalize=0` is required.
+
+```bash
+DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 joined.mp4)
+FADE_OUT=$(awk "BEGIN{print $DUR-1.5}")
+ffmpeg -i joined.mp4 -i audio/music-background-15pct.mp3 \
+  -filter_complex "[1:a]atrim=0:$DUR,asetpts=PTS-STARTPTS,volume=0.15,afade=t=in:st=0:d=0.8,afade=t=out:st=$FADE_OUT:d=1.5[music];[0:a][music]amix=inputs=2:duration=first:normalize=0[aout]" \
+  -map 0:v -map "[aout]" -c:v copy -c:a aac -b:a 192k final.mp4
+```
+
+Music starts at 0:00, trimmed to final duration, fade in 0.8s, fade out
+over the last 1.5s. Natural audio level stays untouched.

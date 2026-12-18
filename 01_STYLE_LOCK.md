@@ -1,49 +1,109 @@
-# 01 — Traditional cel style lock (v5)
+# 01 — Style lock v6: bold-line close-crop cel, dark muted grade (MANDATORY)
 
-**Default for new stories: traditional-cel-v5.** The actual [approved orange-cut frame](style/anchors/approved-orange-cut.webp) is the visual target, approved by the user on 2026-12-18. The canonical production prompt, negatives, and reference instructions live in [style/profile.json](style/profile.json), and the CLI automatically inserts them into original-mode prompts and copies the anchor into the output directory. This is a style-only reference, not a required setting, object, framing, or start frame. The source-analysis mode still follows its own source imagery.
+**This style is mandatory for every video made with this kit, no exceptions.**
+Approved by the user on 2026-12-18 after four test sheets. The visual
+authorities are the actual images, not this text alone:
 
-![Approved traditional-cel visual anchor](style/anchors/approved-orange-cut.webp)
+- [Forest Stream reference sheet, 24 keyframes](reference/forest-stream-24-keyframes.webp) — the style the user wants copied.
+- [Approved mushroom soup test sheet](style/anchors/approved-mushroom-soup-sheet.webp) — a new story in that style, user approved 2026-12-18.
+- [Approved berry stream single frame](style/anchors/approved-berry-stream-frame.webp) — full frame, user approved 2026-12-18. This is the cleanest example of the target: big firm hand lines, line detail on flat shapes, layered background with breathing room.
 
-## The approved rendering recipe
+Attach ALL authority images as style references to every generation.
+Text alone drifts. The orange-cut frame from v5 is retired as the anchor:
+it is too clean, flat, and digital, and produced pastel illustration sheets
+that do not match this style.
 
-- **Foreground:** opaque flat local color; simple readable cel contours in warm dark brown/charcoal with slight thickness variation. Hands have a warm peach base and a single angular tan shadow per major form, sparse crease and nail lines; avoid over-smoothing and mechanical geometry.
-- **Environment:** grouped painted shapes and restrained atmospheric depth. A subdued, softly painted background supports the tactile action rather than competing with it. Use detail selectively by scale, material and focus.
-- **Props/food:** illustrative irregular shapes, discrete shade planes, sparse meaningful surface marks. Draw wood grain by hand, use broad foliage masses, simple readable cut-food cross-sections and graphic water shapes. No realistic micro-texture, CGI shine, photographic lighting or concept-art finish.
-- **Color:** warm natural local colors against cool shadows where appropriate; keep moderate controlled saturation, no global orange/brown filter. The approved anchor is one lighting example, not a mandatory palette.
-- **Composition:** practical framing and visible hand/prop contacts. Keep the film-frame look even when the story changes. Do not reuse the anchor composition to force visual consistency.
+## The one-sentence rule
 
-The approved frame is a successful style calibration, not proof every composition or animation is solved. Some orange cross-sections remain more geometric and outlines cleaner than the source; new shots should avoid additional vector-like simplification.
+Simple clean forms in the foreground, softly layered painted background
+behind them, every element carries drawn line curves, no plain flat element. **The user hates over-detailed
+images.** Never detailed painterly, never flat vector. The middle balance
+is the whole point.
 
-Do not treat "cozy" or a preset name as a style specification. Compare to the approved frames at native resolution. The best reference has two visual layers, not a globally flat image: crisp hand-drawn foreground cels placed on a more atmospheric painted environment. A busy highly textured foreground also misses the target.
+## Line style
 
-## Reference calibration before generating
+BOLD dark brown-black hand-drawn outlines, clearly visible on every form,
+thicker on hands and the main object, interior line curves everywhere:
+knuckles, nails, leaf veins, root hairs, soil clump curves, weave lines.
+Never thin or timid lines, never vector clean.
 
-For reference analysis, select 3–6 representative source frames. For new stories, start from the approved bundled style anchor, then calibrate additional original views as needed: wide landscape, a dark/light weather state, adult hand and hero object close-up, preparation surface, food/cookware close-up and payoff. Use the real images as visual anchors, not only text. Record the observed rendering below. Style anchors are visual evidence; do not reuse their exact setting or content in an original sheet unless called for.
+## Coloring
 
-| Element | What to measure and reproduce |
-|---|---|
-| Background | Depth layers; larger irregular painted shapes with selective small detail, atmospheric color transitions, distinct silhouettes. No generic watercolor wash, excessive noise or entirely flat geometry. |
-| Linework | Thin organic dark brown, dark gray or deep green contours; slightly stronger silhouettes, finer inside lines, controlled construction lines. No thick black marker/vector outline. |
-| Cel shading | Hands and objects use distinct flat shapes for base and shadows, occasional highlight plane where material demands. Do not impose exactly two values on every material. |
-| Hands | Warm peach base, angular tan shadows, readable knuckles/nails, simplified realistic adult proportions, same hands and cuffs across scene. |
-| Plants | Broad legible green silhouettes, pale stem faces and sparse meaningful veins, layered foliage. Wide shots have lower detail than close-ups. |
-| Wood/wicker | Honey/umber material-specific grain, weave and edge construction at close range. Suppress tiny detail at distance; do not forbid meaningful detail. |
-| Water | Blue/teal transparent surfaces, visible rocks where clear, selective reflections, highlights, contact ripples and gravity-driven drips. |
-| Weather | Directional wind, cloud progression, slanted rain streaks where visible, lightning used as a short insert. Slate shadows outside, warm inside. |
-| Food | Recognizable raw/cooked forms, local sear marks, moist highlights and texture, restrained steam. Preserve ingredient identity. |
-| Light | Separate local values and dappled daylight; cool shadows vs amber cooking fire. Avoid uniform brown, excessive HDR or pastel bleaching. |
+Flat opaque cel color in the foreground, exactly two tones per object, one
+hard-edged shadow shape. No gradients, no airbrush on foreground.
 
-Color palette is sampled per source/story, not a universal hex chart. Observe dominant color, secondary color, accent, shadow temperature and highlight. Keep those relationships consistent. The reference forest uses saturated natural greens, cool teal-blue depths, warm honey wood, tan skin, orange embers and silver-blue fish. The rainy garden story instead uses cool slate-blue storm values with amber indoor warmth. The ratio of clean cels to painted environments is the lock.
+- Skin: warm peach base, one angular tan shadow per major form.
+- Greens: deep saturated green, pale thick stems.
+- Water: deep blue-teal, transparent.
+- Wood: honey brown. Fire: amber orange.
+- Shadows: cool and dark, bold. High contrast value range.
+- Overall grade is DARKER and more muted than typical anime illustration:
+  deep soil browns, dark teal-greens, film-like muted saturation. Measured
+  2026-12-18: reference frame brightness ~76, saturation ~30%; a test sheet
+  at brightness ~90, saturation ~43% was too bright and clean. Aim for the
+  reference numbers, not brighter.
+- Never pastel, never washed yellow-green, never sepia, never bright clean
+  digital color.
+
+## Background painting
+
+Hand-painted gouache behind the cels. Large grouped shapes, layered depth:
+dark teal-green far layer, mid green layer, lighter near layer. Soft painted
+edges, gentle transitions, dappled light shapes, atmosphere. Backgrounds are
+painted, never flat solid color, never photographic, never busy with small
+detail. Forest is shady and cool: tall simple trunks, canopy as dark green
+masses, a little light leaking through. Not golden hour, not bright.
+
+## Detail level, per element
+
+Detail in this style is LINE detail, not texture detail. The reference is
+full of drawn contour curves: leaf veins and leaf edge curves, wicker weave
+lines, fish scale arcs, wood grain curves, water ripple rings, stone contour
+lines, hand crease lines. That linework IS the detail and must be present.
+What is banned is painterly/texture detail: brush noise, micro-texture,
+airbrush gradients, photographic rendering. Flat color shapes plus rich
+hand-drawn line curves on top.
+
+- Plants: large readable leaves, one shape per leaf, broad overlapping,
+  pale stems, one or two vein lines. No small-leaf noise.
+- Water: transparent blue, round stones visible below, white ripple rings,
+  soft light shapes. Drawn, calm. No reflection detail.
+- Hands: BIG in the foreground, filling the lower frame, slender adult POV
+  hands with firm bold contour lines, readable fingers, knuckle and crease
+  lines, nails, real physical contact with objects. Skin always peach with
+  one tan shadow. Small or timid hands are a reject.
+- Wicker: cross weave lines and rope rim twists. Wood: long grain curve lines and knot rings.
+  Earthenware: plain, clear rim. Stones: round, one highlight.
+- Food: identity consistent across panels, simple scale/vein marks only,
+  glossy from one highlight shape.
+- Every element carries its own line curves (see STYLE_ANALYSIS.md per-element table). No micro-texture, no noise, no sparkle.
+
+## Composition
+
+VERY CLOSE CROP, like the reference video frames. Hands and the main object
+fill most of the frame, entering from the frame edges. Background is only
+the immediate ground, water surface, or table, simple and subordinate,
+slightly darker than the foreground. NO scenic vista, no waterfall panorama,
+no mountains, no sky, no horizon in action shots. Establishing wides are
+rare and brief. Each panel is the frozen moment BEFORE the action: whole
+cake before cutting, never already cut.
+
+## Reject on sight
+
+Over-detailed painterly texture, busy foliage, realistic lighting, god rays
+everywhere, flat vector poster, empty solid backgrounds, pastel colors,
+CGI gloss, plastic food, gradients on foreground, thick black outlines,
+objects changing identity between panels.
 
 ## Generation method
 
-1. Attach the bundled approved anchor to one original full-size calibration frame before producing the entire sheet. For new lighting, locations or material categories, also compare an establishing view, hand contact and payoff as needed.
-2. Confirm the new image retains the approved rendering recipe, then build original location and prop/hand anchors. Record coordinates, colors, identity and shape constraints in the manifest.
-3. Feed the approved visual references to every new frame. Where a setup is repeated, feed its prior approved frame and request only the specified state change. Keep model configuration/seed where possible, but do not assume seed alone ensures consistency.
-4. Generate at intended output aspect (typically 16:9) individually. Review at thumbnail and full size: silhouette, line treatment, local colors, shadows, foreground vs background detail, hand anatomy and physical state.
-5. Repair the offending panel, not the entire sheet. Do not hide drift with a low-resolution grid.
-
-## Camera
-Prefer stable intentional framing inside short shots, with variation in angle and shot size. Pan, dolly, embodied POV tracking or slight push-ins are allowed selectively when motivated by the action and consistent with the source/brief. No blanket zero-pixel movement rule or random camera motion. Do not force a cat, red accent, storm, or any character into every story.
-
-Negative constraints: no copied watermark, typography, pasted reference grid, CGI gloss, photorealism, vector-like cartoon outlines, excessive brush effects on foreground, smeared textures, neon greens, cloned objects, false depth blur, random style drift.
+1. Attach all authority images as style references to every generation.
+   Generate frames FULL SIZE one by one, then assemble the sheet from those
+   frames with code. Asking the model for a 16-panel grid directly packs
+   detail into small panels and reads busy; full frames stay clean.
+2. Build the sheet prompt from the per-element rules above plus the story.
+   Never write only "Ghibli style" or "cozy anime" — that is generic and
+   produces the wrong rendering.
+3. Generate the 16-panel sheet, inspect it against the reference sheet
+   element by element, regenerate only the panels that drift.
+4. Show the sheet for user verdict before spending on video generation.
