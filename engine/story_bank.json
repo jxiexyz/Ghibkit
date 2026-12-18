@@ -1,0 +1,242 @@
+[
+  {
+    "title": "Castella Madu di Rumah Kayu",
+    "setting": "rice fields",
+    "main_ingredient": "honey",
+    "main_food": "castella cake",
+    "drink": "barley tea",
+    "accent": "camellia red",
+    "companion": "none",
+    "sleeve": "cream"
+  },
+  {
+    "title": "Dorayaki di Kebun Teh",
+    "setting": "tea fields",
+    "main_ingredient": "azuki beans",
+    "main_food": "dorayaki",
+    "drink": "hojicha",
+    "accent": "vermilion bridge",
+    "companion": "black cat",
+    "sleeve": "mustard-yellow"
+  },
+  {
+    "title": "Taiyaki di Sungai Desa",
+    "setting": "village river",
+    "main_ingredient": "custard",
+    "main_food": "taiyaki",
+    "drink": "green tea",
+    "accent": "red maple",
+    "companion": "none",
+    "sleeve": "sage green"
+  },
+  {
+    "title": "Onigiri Bakar Miso",
+    "setting": "bamboo forest",
+    "main_ingredient": "rice and miso",
+    "main_food": "grilled onigiri",
+    "drink": "miso soup",
+    "accent": "red umbrella",
+    "companion": "brown dog",
+    "sleeve": "navy"
+  },
+  {
+    "title": "Sup Labu di Ladang",
+    "setting": "pumpkin field",
+    "main_ingredient": "pumpkin",
+    "main_food": "pumpkin soup",
+    "drink": "ginger tea",
+    "accent": "orange pumpkin",
+    "companion": "black cat",
+    "sleeve": "cream"
+  },
+  {
+    "title": "Pai Apel di Kebun Apel",
+    "setting": "apple orchard",
+    "main_ingredient": "apples",
+    "main_food": "apple pie",
+    "drink": "cinnamon tea",
+    "accent": "red apples",
+    "companion": "none",
+    "sleeve": "rust red"
+  },
+  {
+    "title": "Roti Kayu Manis di Jalan Desa",
+    "setting": "village road",
+    "main_ingredient": "cinnamon",
+    "main_food": "cinnamon rolls",
+    "drink": "hot milk",
+    "accent": "red postbox",
+    "companion": "white cat",
+    "sleeve": "mustard-yellow"
+  },
+  {
+    "title": "Puding Karamel di Teras",
+    "setting": "farmhouse porch",
+    "main_ingredient": "eggs and milk",
+    "main_food": "caramel pudding",
+    "drink": "black tea",
+    "accent": "red geranium",
+    "companion": "none",
+    "sleeve": "sage green"
+  },
+  {
+    "title": "Ubi Bakar dan Teh Jahe",
+    "setting": "sweet potato field",
+    "main_ingredient": "sweet potatoes",
+    "main_food": "roasted sweet potato",
+    "drink": "ginger tea",
+    "accent": "red maple",
+    "companion": "brown dog",
+    "sleeve": "cream"
+  },
+  {
+    "title": "Dango Mitarashi di Hutan Bambu",
+    "setting": "bamboo forest",
+    "main_ingredient": "rice flour",
+    "main_food": "mitarashi dango",
+    "drink": "green tea",
+    "accent": "vermilion torii",
+    "companion": "none",
+    "sleeve": "navy"
+  },
+  {
+    "title": "Anmitsu di Kebun Jeruk",
+    "setting": "citrus grove",
+    "main_ingredient": "mandarin oranges",
+    "main_food": "anmitsu",
+    "drink": "barley tea",
+    "accent": "orange fruit",
+    "companion": "black cat",
+    "sleeve": "cream"
+  },
+  {
+    "title": "Sup Miso Tahu Pagi Hujan",
+    "setting": "rice fields",
+    "main_ingredient": "tofu and wakame",
+    "main_food": "miso soup",
+    "drink": "green tea",
+    "accent": "red camellia",
+    "companion": "none",
+    "sleeve": "sage green"
+  },
+  {
+    "title": "Kari Sayur di Rumah Kebun",
+    "setting": "vegetable garden",
+    "main_ingredient": "carrots and potatoes",
+    "main_food": "vegetable curry rice",
+    "drink": "barley tea",
+    "accent": "red tomatoes",
+    "companion": "brown dog",
+    "sleeve": "mustard-yellow"
+  },
+  {
+    "title": "Pancake Madu di Padang Bunga",
+    "setting": "flower meadow",
+    "main_ingredient": "honey and berries",
+    "main_food": "pancakes",
+    "drink": "black tea",
+    "accent": "red poppies",
+    "companion": "white cat",
+    "sleeve": "cream"
+  },
+  {
+    "title": "Kue Beras Kukus Yuzu",
+    "setting": "citrus grove",
+    "main_ingredient": "yuzu",
+    "main_food": "steamed rice cakes",
+    "drink": "yuzu tea",
+    "accent": "yellow yuzu",
+    "companion": "none",
+    "sleeve": "sage green"
+  },
+  {
+    "title": "Selai Yuzu dan Roti Panggang",
+    "setting": "citrus grove",
+    "main_ingredient": "yuzu",
+    "main_food": "yuzu jam toast",
+    "drink": "black tea",
+    "accent": "yellow yuzu",
+    "companion": "black cat",
+    "sleeve": "rust red"
+  },
+  {
+    "title": "Coklat Panas di Rumah Salju Ringan",
+    "setting": "pine forest",
+    "main_ingredient": "cocoa",
+    "main_food": "hot chocolate with marshmallow",
+    "drink": "hot chocolate",
+    "accent": "red scarf on fence",
+    "companion": "none",
+    "sleeve": "cream"
+  },
+  {
+    "title": "Sup Jagung di Ladang Jagung",
+    "setting": "corn field",
+    "main_ingredient": "corn",
+    "main_food": "corn soup",
+    "drink": "barley tea",
+    "accent": "red barn",
+    "companion": "brown dog",
+    "sleeve": "mustard-yellow"
+  },
+  {
+    "title": "Gyoza Sayur di Dapur Desa",
+    "setting": "vegetable garden",
+    "main_ingredient": "cabbage",
+    "main_food": "vegetable gyoza",
+    "drink": "green tea",
+    "accent": "red chili strings",
+    "companion": "none",
+    "sleeve": "navy"
+  },
+  {
+    "title": "Takoyaki di Pantai Mendung",
+    "setting": "cloudy coast",
+    "main_ingredient": "octopus and batter",
+    "main_food": "takoyaki",
+    "drink": "barley tea",
+    "accent": "red lantern",
+    "companion": "seagull",
+    "sleeve": "cream"
+  },
+  {
+    "title": "Korokke Kentang di Ladang",
+    "setting": "potato field",
+    "main_ingredient": "potatoes",
+    "main_food": "potato korokke",
+    "drink": "miso soup",
+    "accent": "red tractor far away",
+    "companion": "black cat",
+    "sleeve": "sage green"
+  },
+  {
+    "title": "Cream Stew di Rumah Hutan",
+    "setting": "cedar forest",
+    "main_ingredient": "mushrooms and carrots",
+    "main_food": "cream stew",
+    "drink": "herb tea",
+    "accent": "red mushrooms",
+    "companion": "none",
+    "sleeve": "cream"
+  },
+  {
+    "title": "Zenzai Kacang Merah",
+    "setting": "rice fields",
+    "main_ingredient": "azuki beans",
+    "main_food": "zenzai with mochi",
+    "drink": "green tea",
+    "accent": "red camellia",
+    "companion": "white cat",
+    "sleeve": "mustard-yellow"
+  },
+  {
+    "title": "Roti Susu di Peternakan Kecil",
+    "setting": "small farm",
+    "main_ingredient": "milk",
+    "main_food": "milk bread",
+    "drink": "hot milk",
+    "accent": "red barn",
+    "companion": "brown dog",
+    "sleeve": "cream"
+  }
+]
