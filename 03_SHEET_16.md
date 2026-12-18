@@ -17,7 +17,7 @@ RESULT: the useful final state/texture/pose, e.g. fish settled in basket, greens
 One START per original shot at shot start, optional later ACTION/RESULT anchors. No automatic extra hard cuts between these anchors. For a static environmental insert a start frame can already show wind/rain. If planning a clip with a single overall start image plus textual transitions, still identify internal camera setups and states.
 
 ## C. Original image generation
-- Fill a shot manifest first; use `kit.py prompts` for per-panel image prompts and video prompt.
+- Fill a shot manifest first; use `kit.py prompts` for per-panel image prompts, video prompt, the approved_style_anchor.webp and style_inputs.json (default original mode). Attach the anchor image as an actual style-reference input for each generation, not as a literal universal start frame. Approve one standalone proof before the full sheet.
 - Use approved visual style anchor(s) and location/character/prop master images. Generate each image individually at full aspect. For repeated angle/objects use prior approved image and change only what the state requires. Never rely on the full collage as the only source of usable start frames.
 - The image prompt contains camera, exact moment, hand count where relevant, objects and current state. Exclude future results from a START description. The animated motion and full outcome belong in the video prompt; ACTION and RESULT frames themselves are legitimate.
 - Inspect each frame at native size, repair local failures. Save images as relative paths from manifest. The script enforces target aspect and refuses missing images. Assemble labeled sheet with `kit.py build`. Optionally share the individual clean PNGs with provider that accepts single-frame images.

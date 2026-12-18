@@ -12,6 +12,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 ROOT = Path(__file__).resolve().parent
+DEFAULT_STYLE_PROFILE = ROOT / "style/profile.json"
 
 def write_json(path, obj):
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -248,6 +249,33 @@ def prompts(args):
     manifest=Path(args.manifest).resolve(); plan=validate(load(manifest)); out=Path(args.out); out.mkdir(parents=True,exist_ok=True)
     style=plan["style"]; common=plan.get("continuity","Maintain object identity and consistent environment and hands.")
     mode=plan["mode"]
+    # Reference analysis follows the observed source; new stories default to the approved visual anchor.
+    profile = None
+    if mode == "original" and plan.get("style_profile", "traditional-cel-v5") != "custom":
+        profile = load(DEFAULT_STYLE_PROFILE)
+        if plan.get("style_profile", profile["id"]) != profile["id"]:
+            raise ValueError(f"Unknown original style profile: {plan['style_profile']}")
+        anchor = ROOT / profile["anchor"]
+        if not anchor.is_file():
+            raise ValueError(f"Missing approved style anchor: {anchor}")
+        shutil.copyfile(anchor, out / "approved_style_anchor.webp")
+        style = (
+            f"APPROVED DEFAULT STYLE: {profile['id']}\n"
+            + profile["visual_direction"] + "\n"
+            + profile["reference_usage"] + "\n"
+            + "STYLE NEGATIVES: " + profile["negative_direction"] + "\n"
+            + "STORY-SPECIFIC COLORS AND LIGHT (secondary to the approved drawing technique): " + style
+        )
+        write_json(out / "style_inputs.json", {
+            "profile": profile["id"],
+            "style_reference": "approved_style_anchor.webp",
+            "use": profile["reference_usage"],
+            "image_inputs": [
+                {"panel": p["id"], "prompt": f"image_prompts/{p['id']}.txt",
+                 "style_reference": "approved_style_anchor.webp", "planned_frame": p["image"]}
+                for sh in plan["shots"] for p in sh["panels"]
+            ],
+        })
     lines=[f"Create a {plan['duration']:.2f}-second cohesive hand-drawn animated short film.",
            "Use the supplied image sheet as a chronological storyboard and visual-style/composition guide. Read left to right, top to bottom. Adjacent panels may belong to one continuous shot. Render every shot full-screen; no collage, labels, text, borders, watermark, or slideshow.",
            ("Reference panels are sampled real moments, not necessarily starts; use the action description to reconstruct the beginning, progression and result." if mode=="reference" else "Original panels have explicit START, ACTION or RESULT roles; use them as temporal targets, not simultaneous scenes."),

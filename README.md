@@ -1,6 +1,6 @@
-# Ghibkit — Reference-to-Animation Pipeline v4
+# Ghibkit — Reference-to-Animation Pipeline v5
 
-A practical two-mode workflow for cinematic cozy hand-drawn animation. The target is the actual source keyframes, not an invented flattened definition of the style. A shot is a camera setup/time segment; a keyframe is a moment in a shot. They are NOT interchangeable.
+A practical two-mode workflow for cinematic cozy hand-drawn animation. Reference analysis preserves actual source keyframes; original stories default to the user-approved traditional-cel-v5 visual anchor. A shot is a camera setup/time segment; a keyframe is a moment in a shot. They are NOT interchangeable.
 
 ## Start here
 
@@ -25,6 +25,8 @@ For your own video, replace the input path and author a new manifest based on th
 If using the public GitHub repo, supply your own authorized `examples/reference_forest/input/source.mp4` to reproduce this exact analysis; the user-provided video and extracted images are not re-published. Work with a different source by creating a matching manifest.
 
 ### Mode B — make a NEW story
+
+**Default visual style: traditional-cel-v5.** [View the approved original frame](style/anchors/approved-orange-cut.webp). It anchors thin organic lines, flat peach/tan cel shading, controlled hand-drawn material detail, and painted blue-green depth. The full rule is in [style/profile.json](style/profile.json). Generate a single original proof frame first, with the actual anchor as a style-only image input. Do not treat the orange-cut example as a universal START frame. The prompt command copies the anchor and writes `style_inputs.json` so generation agents have a concrete reference rather than a style name alone. The manifest's `style` describes story-specific color/lighting and remains subordinate to the approved drawing technique. Explicitly use `"style_profile": "custom"` only for an intentional user-requested departure.
 
 ```bash
 python kit.py validate examples/original_garden/manifest.json
