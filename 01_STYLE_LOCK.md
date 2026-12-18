@@ -5,13 +5,10 @@ Approved by the user on 2026-12-18 after four test sheets. The visual
 authorities are the actual images, not this text alone:
 
 - [Forest Stream reference sheet, 24 keyframes](reference/forest-stream-24-keyframes.webp) — the style the user wants copied.
-- [Approved mushroom soup test sheet](style/anchors/approved-fixed-style-sheet.webp) — a new story in that style, user approved 2026-12-18.
-- [Approved berry stream single frame](style/anchors/approved-fixed-style-sheet.webp) — full frame, user approved 2026-12-18. This is the cleanest example of the target: big firm hand lines, line detail on flat shapes, layered background with breathing room.
+- [Approved fixed style sheet](style/anchors/approved-fixed-style-sheet.webp) — THE only example, user approved 2026-12-18 as 1000% the target.
 
 Attach ALL authority images as style references to every generation.
-Text alone drifts. The orange-cut frame from v5 is retired as the anchor:
-it is too clean, flat, and digital, and produced pastel illustration sheets
-that do not match this style.
+Text alone drifts.
 
 ## The one-sentence rule
 
