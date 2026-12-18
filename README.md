@@ -9,8 +9,11 @@ Style codename: `cozy-rainy-iyashikei-cel-v1`
 1. **Pick a story** with `02_STORY_ENGINE.md` or run `engine/pick_story.py`.
    One new story. Never repeat a food or setting that was just used.
 2. **Make the sheet first, 16 panels.** Follow `03_SHEET_16.md`.
-   Every panel is the state BEFORE the action. Not cut yet, not poured yet,
-   not baked yet, not opened yet. The action happens in the video, not the sheet.
+   Every panel is the frozen moment BEFORE the action. Nothing has happened
+   yet: not cut, not poured, not baked, not opened, not picked.
+   The action happens only in the video, never in the sheet.
+   Action words are banned from sheet text, or the image model
+   will draw the action already finished.
 3. **Generate the video** scene by scene from the sheet panels,
    following `04_VIDEO_GENERATE.md`. Locked camera, one simple motion
    per scene, hard cuts, about 22 seconds total.

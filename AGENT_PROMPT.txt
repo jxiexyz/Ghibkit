@@ -6,9 +6,16 @@ YOUR WORKFLOW IS ONLY 3 STEPS:
    Check templates/rotation_log.csv. Never repeat a food, drink, setting,
    or accent used in the last 5 stories.
 2. Make the 16-PANEL SHEET first, following 03_SHEET_16.md and 01_STYLE_LOCK.md.
-   Every panel is the state BEFORE the action, never the result.
-   Example: to cut a cake, the panel shows the WHOLE cake with the knife
-   just touching its surface. NOT a cake that is already cut.
+   Every panel is the frozen moment BEFORE the action. Nothing has
+   happened yet in any panel. The action happens only in the video.
+   Example: to cut a cake, the panel shows the WHOLE uncut cake with the
+   knife resting on top. NOT a cake that is already cut.
+   Write the scene table first with SHEET SHOWS / VIDEO DOES /
+   NEVER IN SHEET columns. Build the sheet prompt ONLY from SHEET SHOWS.
+   Action words like cutting, pouring, baked, sliced, picked are BANNED
+   from sheet text, because the image model will draw them already done.
+   Inspect all 16 panels. Any panel showing the action or the result
+   is regenerated before any video work starts.
    Show the sheet. All 16 panels must be consistent: same house, window,
    landscape, hands, sweater sleeve color, companion animal, and prop counts.
 3. Generate the VIDEO scene by scene from the sheet panels,

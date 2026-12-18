@@ -1,9 +1,16 @@
 # Scene Table, about 22 seconds total
 
 Totally locked camera in every scene. Hard cuts everywhere.
-Every panel is the state BEFORE the action.
 
-| # | Duration | Shot | Initial state in panel | Action in video | End state |
+CRITICAL: `SHEET SHOWS` is the frozen moment BEFORE the action.
+Nothing has happened yet. No action verbs, no result words in that column.
+`VIDEO DOES` is the action, and that text NEVER goes into the sheet prompt.
+`NEVER IN SHEET` is the result that must not be visible in the panel yet.
+
+Example row:
+| 14 | 1.6s | Close-up POV | Whole uncut cake on a plate, knife blade resting on top, hand holding the handle, nothing cut yet | Knife slowly cuts through, halves separate | Sliced cake, visible filling |
+
+| # | Duration | Shot | SHEET SHOWS (before only, static) | VIDEO DOES (never in sheet prompt) | NEVER IN SHEET |
 |---|---|---|---|---|---|
 | 01 | 1.3s | Wide |  |  |  |
 | 02 | 1.3s |  |  |  |  |
@@ -24,3 +31,6 @@ Every panel is the state BEFORE the action.
 
 Scene 13 is the breath: rainy window, smallest motion.
 Scene 16 stops before the food is eaten up.
+Before generating the sheet, scan the SHEET SHOWS column for banned words:
+cutting, sliced, pouring, poured, full, baked, golden, cooked, opened,
+split, picked, washed, folded, melted. Rewrite every hit as a before-state.

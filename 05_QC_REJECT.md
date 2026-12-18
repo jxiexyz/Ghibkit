@@ -5,8 +5,13 @@ If one point hits, fix only that scene. Do not redo everything.
 
 ## Reject the sheet if
 
-- [ ] Any panel is already at the end result: cake already cut,
-      tea already poured, food already baked, fruit already picked.
+- [ ] Any panel shows the action in progress or already finished:
+      cake already cut or being cut, tea already poured or pouring,
+      food already baked or golden, fruit already picked,
+      food already opened. The panel must be the frozen moment
+      BEFORE anything happens. Regenerate that panel, no video yet.
+- [ ] The sheet prompt contained action words from the VIDEO DOES column.
+      Sheet text is before-state only, always.
 - [ ] The style misses: photographic grass detail, realistic water
       reflections, droplet-covered leaves, dense rain, gritty texture,
       neon colors.
