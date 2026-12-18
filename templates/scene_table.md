@@ -1,4 +1,4 @@
-# Scene Table, about 22 seconds total
+# Scene Table, about 26 seconds total
 
 Totally locked camera in every scene. Hard cuts everywhere.
 

@@ -2,7 +2,7 @@
 
 A kit for a Muse agent to make cozy rainy-day anime videos with a consistent
 style, minimal AI-slop motion, and stories that do not repeat themselves.
-Style codename: `cozy-rainy-iyashikei-cel-v1`
+Style codename: `cozy-ghibli-detailed-v2`
 
 ## Workflow: only 3 steps. Do not overthink.
 
@@ -16,7 +16,7 @@ Style codename: `cozy-rainy-iyashikei-cel-v1`
    will draw the action already finished.
 3. **Generate the video** scene by scene from the sheet panels,
    following `04_VIDEO_GENERATE.md`. Locked camera, one simple motion
-   per scene, hard cuts, about 22 seconds total.
+   per scene, hard cuts, about 26 seconds total.
 
 Before sending the result, check `05_QC_REJECT.md`. If anything hits the
 reject list, fix only that scene. Do not redo everything.

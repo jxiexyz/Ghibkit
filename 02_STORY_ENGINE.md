@@ -35,16 +35,19 @@ with `templates/story_brief.md`.
 
 ## The structure never changes
 
-About 22 seconds, 16 scenes, hard cuts, uneven durations of 1.0-1.9 seconds.
+About 26 seconds, 16 scenes, hard cuts, uneven durations of 1.1-2.2 seconds.
 
-- Scenes 1-6, outside: weather arrives, red accent, main ingredient
-  is found or picked.
-- Scenes 7-12, inside: ingredient is prepared, cooking process,
-  the food transforms.
-- Scene 13: the breath. Rainy window, companion animal, steam.
-  The smallest motion in the video.
-- Scenes 14-16, payoff: food is opened or cut, drink is poured,
-  close-up of the food being lifted. Stop before it is eaten up.
+- Scene 1: sunny establishing wide shot of the house and garden.
+- Scenes 2-5, weather turns: wind, laundry or garden chore rushed
+  before the storm, lightning insert, rain over the garden.
+- Scenes 6-12, inside cooking: prep, transfer, pan cooking,
+  sauce or soup, assemble, into the oven or pot.
+- Scene 13: transformation close-up, cheese melts, sauce bubbles,
+  bread rises, steam. The food visibly changes.
+- Scenes 14-15, payoff: finished dish served, texture close-up,
+  cheese pull, spoon lift, steam.
+- Scene 16: reaction shot, the cat at the table looking at the dish.
+Savory home cooking is the default now, sweets are the rotation.
 
 Cause and effect must connect: the ingredient picked in the early scenes
 is the ingredient cooked in the middle and eaten at the end.

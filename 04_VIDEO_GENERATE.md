@@ -7,9 +7,9 @@ Depth comes from objects moving toward or away from the camera,
 never from the camera moving.
 
 - Generate image-to-video, 3-5 seconds per scene, from the sheet panel.
-- Trim the best part to the table duration, 1.0-1.9 seconds per scene.
+- Trim the best part to the table duration, 1.1-2.2 seconds per scene.
 - Join everything with hard cuts. No dissolve, no fade between scenes.
-- About 22 seconds total, 16 scenes.
+- About 26 seconds total, 16 scenes.
 - Important or two-stage actions get 1.7-1.9 seconds.
   Quick inserts get about 1.0 second. Uneven durations are deliberate.
 
@@ -42,7 +42,7 @@ Simplify the motion: one verb, one object, one clear direction.
 
 ## Per-scene video prompt template
 
-    Animate this exact start frame in cozy-rainy-iyashikei-cel-v1 style.
+    Animate this exact start frame in cozy-ghibli-detailed-v2 style.
     Locked-off static camera, no zoom, no pan, no camera movement.
     The scene begins in the BEFORE state shown in the frame.
     Only this motion: [ONE MOTION, for example: the knife slowly cuts
@@ -72,5 +72,5 @@ Simplify the motion: one verb, one object, one clear direction.
 
 - One joined finished video file, never separate parts.
 - 16:9 full-frame, no black bars, no watermark, no text.
-- Verify: about 22 seconds, 16 scenes, locked backgrounds,
+- Verify: about 26 seconds, 16 scenes, locked backgrounds,
   identical style, rain continuity, natural audio audible above the music.

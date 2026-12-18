@@ -37,7 +37,7 @@ If one point hits, fix only that scene. Do not redo everything.
 
 ## Reject the final video if
 
-- [ ] Total duration is not about 22 seconds, or scenes are not 16.
+- [ ] Total duration is not about 26 seconds, or scenes are not 16.
 - [ ] There are black bars, a watermark, text, or a logo.
 - [ ] Artificial per-action sound effects sound synthesized,
       or the music covers the natural audio.

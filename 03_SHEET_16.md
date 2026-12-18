@@ -69,7 +69,7 @@ Formula: [static composition] + [object untouched and intact] +
 
     Create one clean 4x4 storyboard sheet, 16 landscape 16:9 panels,
     read left to right, top to bottom, no text, no numbers, no watermark.
-    Style: cozy-rainy-iyashikei-cel-v1. [paste 01_STYLE_LOCK.md]
+    Style: cozy-ghibli-detailed-v2. [paste 01_STYLE_LOCK.md]
     CRITICAL: every panel is a frozen moment BEFORE the action.
     Nothing has happened yet in any panel. No action in progress,
     no finished result, no cut food, no poured drink, no baked color,
