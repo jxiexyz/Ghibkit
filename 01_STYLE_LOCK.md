@@ -6,7 +6,7 @@ authorities are the actual images, not this text alone:
 
 - [Forest Stream reference sheet, 24 keyframes](reference/forest-stream-24-keyframes.webp) — the style the user wants copied.
 - [Approved mushroom soup test sheet](style/anchors/approved-fixed-style-sheet.webp) — a new story in that style, user approved 2026-12-18.
-- [Approved berry stream single frame](style/anchors/approved-berry-stream-frame.webp) — full frame, user approved 2026-12-18. This is the cleanest example of the target: big firm hand lines, line detail on flat shapes, layered background with breathing room.
+- [Approved berry stream single frame](style/anchors/approved-fixed-style-sheet.webp) — full frame, user approved 2026-12-18. This is the cleanest example of the target: big firm hand lines, line detail on flat shapes, layered background with breathing room.
 
 Attach ALL authority images as style references to every generation.
 Text alone drifts. The orange-cut frame from v5 is retired as the anchor:
@@ -15,9 +15,8 @@ that do not match this style.
 
 ## The one-sentence rule
 
-Simple clean forms in the foreground, softly layered painted background
-behind them, every element carries drawn line curves, no plain flat element. **The user hates over-detailed
-images.** Never detailed painterly, never flat vector. The middle balance
+Bold-line forms in the foreground, softly layered painted background
+behind them, every element carries drawn line curves, no plain flat element. **The user hates texture detail and busy backgrounds, not line detail.** Never detailed painterly, never flat vector. The middle balance
 is the whole point.
 
 ## Line style
@@ -68,7 +67,7 @@ hand-drawn line curves on top.
   pale stems, one or two vein lines. No small-leaf noise.
 - Water: transparent blue, round stones visible below, white ripple rings,
   soft light shapes. Drawn, calm. No reflection detail.
-- Hands: BIG in the foreground, filling the lower frame, slender adult POV
+- Hands: BIG in the foreground, filling the lower frame, huge adult POV
   hands with firm bold contour lines, readable fingers, knuckle and crease
   lines, nails, real physical contact with objects. Skin always peach with
   one tan shadow. Small or timid hands are a reject.

@@ -26,7 +26,7 @@ If using the public GitHub repo, supply your own authorized `examples/reference_
 
 ### Mode B — make a NEW story
 
-**MANDATORY STYLE v6: bold-line close-crop cel, dark muted grade.** The user hates texture detail and busy backgrounds, not line detail. Foreground is flat two-tone cel with BOLD dark brown-black outlines on every form; background is hand-painted gouache in large layered shapes; every element carries drawn line curves, no plain flat element. Never detailed painterly, never flat vector, never pastel. Attach ALL authority images to every generation: [Forest Stream reference sheet](reference/forest-stream-24-keyframes.webp) and [approved mushroom soup sheet](style/anchors/approved-fixed-style-sheet.webp). Full rules in [01_STYLE_LOCK.md](01_STYLE_LOCK.md) and [style/profile.json](style/profile.json). The v5 orange-cut anchor is retired.
+**MANDATORY STYLE v6: bold-line close-crop cel, dark muted grade.** The user hates texture detail and busy backgrounds, not line detail. Foreground is flat two-tone cel with BOLD dark brown-black outlines on every form; background is hand-painted gouache in large layered shapes; every element carries drawn line curves, no plain flat element. Never detailed painterly, never flat vector, never pastel. Attach ALL authority images to every generation: [Forest Stream reference sheet](reference/forest-stream-24-keyframes.webp) and [approved fixed style sheet](style/anchors/approved-fixed-style-sheet.webp). Full rules in [01_STYLE_LOCK.md](01_STYLE_LOCK.md) and [style/profile.json](style/profile.json). 
 
 ```bash
 python kit.py validate examples/original_garden/manifest.json

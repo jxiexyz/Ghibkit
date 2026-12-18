@@ -19,7 +19,7 @@ A valid JSON manifest is not visual approval. The CLI checks structure; a model/
 
 ## C Image gate (inspect full-size / thumbnail)
 - [ ] Original-mode proof frame compared to the user-approved style anchor; every later frame checked against it plus relevant approved location/prop anchors.
-- [ ] Thin warm organic contours, flat peach/tan hand shading, simplified organic food/plant forms, restrained material lines and subordinate painted background. Reject photorealistic grain, vector-perfect food shapes, dense foliage texture, cinematic HDR and airbrushed foreground.
+- [ ] BOLD dark brown-black contours, flat peach/tan hand shading, line detail on every element and subordinate painted background. Reject photorealistic grain, vector-perfect food shapes, dense foliage texture, cinematic HDR and airbrushed foreground.
 - [ ] Actual style reference image used as input; no forced orange props, cloned reference composition or generic text-only substitution. Authorization to use a custom style must come from the user.
 - [ ] Foreground cel lines and shadow treatment match approved visual anchors; background painterly depth/control consistent.
 - [ ] No false flat style, arbitrary texture, 3D gloss, changed anatomy, outlines, colors or drift.
