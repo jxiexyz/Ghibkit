@@ -348,30 +348,6 @@
     "payoff": "clay pot lid lifted, steam and mushrooms"
   },
   {
-    "title": "Laundry Day and the Sudden Storm",
-    "setting": "farmhouse garden",
-    "main_ingredient": "laundry",
-    "main_food": "folded warm laundry",
-    "drink": "barley tea",
-    "accent": "pastel shirts",
-    "companion": "white cat",
-    "sleeve": "cream",
-    "activity_chain": "hang laundry in the sun, wind picks up, rush to take it down, fold it indoors while rain falls",
-    "payoff": "stack of folded laundry, cat sleeping on top"
-  },
-  {
-    "title": "Repairing a Bicycle by the Shed",
-    "setting": "farmhouse shed",
-    "main_ingredient": "bicycle chain",
-    "main_food": "repaired bicycle ride",
-    "drink": "lemonade",
-    "accent": "red bicycle",
-    "companion": "brown dog",
-    "sleeve": "navy",
-    "activity_chain": "find the loose chain, oil and fix it with tools, pump the tires, test ride down the village road",
-    "payoff": "bicycle bell ringing, road ahead"
-  },
-  {
     "title": "Making Strawberry Jam",
     "setting": "strawberry patch",
     "main_ingredient": "strawberries",
@@ -382,30 +358,6 @@
     "sleeve": "cream",
     "activity_chain": "pick strawberries, wash them, simmer jam in a copper pot, spread on toast",
     "payoff": "jam jar and glossy toast close-up"
-  },
-  {
-    "title": "Feeding the Ducks at the Pond",
-    "setting": "village pond",
-    "main_ingredient": "bread and greens",
-    "main_food": "duck feeding",
-    "drink": "barley tea",
-    "accent": "red maple",
-    "companion": "ducks",
-    "sleeve": "sage green",
-    "activity_chain": "chop greens, walk to the pond, scatter feed, ducklings follow in a line",
-    "payoff": "ducklings in a row on rippling water"
-  },
-  {
-    "title": "Planting Rice Seedlings",
-    "setting": "rice fields",
-    "main_ingredient": "rice seedlings",
-    "main_food": "planted rice field",
-    "drink": "barley tea",
-    "accent": "red umbrella",
-    "companion": "none",
-    "sleeve": "mustard-yellow",
-    "activity_chain": "carry seedling bundles, wade into the paddy, plant rows by hand, wash muddy hands in the channel",
-    "payoff": "neat green rows reflecting the sky"
   },
   {
     "title": "Beachcombing and Grilling Corn",
@@ -516,30 +468,6 @@
     "payoff": "stretchy mochi pull"
   },
   {
-    "title": "Catching Fireflies at Dusk",
-    "setting": "rice fields at dusk",
-    "main_ingredient": "fireflies",
-    "main_food": "firefly lantern evening",
-    "drink": "barley tea",
-    "accent": "red lantern",
-    "companion": "black cat",
-    "sleeve": "navy",
-    "activity_chain": "walk the paddy path at dusk, catch fireflies gently in a jar, watch them glow, release them",
-    "payoff": "jar of lights opening into the night"
-  },
-  {
-    "title": "Repairing the Garden Fence",
-    "setting": "vegetable garden",
-    "main_ingredient": "bamboo poles",
-    "main_food": "repaired fence and seedlings",
-    "drink": "herb tea",
-    "accent": "red flowers",
-    "companion": "brown dog",
-    "sleeve": "mustard-yellow",
-    "activity_chain": "find the broken fence, cut bamboo, tie new poles, plant seedlings along it",
-    "payoff": "straight fence, seedlings in a row"
-  },
-  {
     "title": "Baking Bread in the Clay Oven",
     "setting": "farmhouse yard",
     "main_ingredient": "wheat dough",
@@ -562,17 +490,5 @@
     "sleeve": "sage green",
     "activity_chain": "harvest leafy greens, carry them to the spring, wash leaves in cold clear water, blanch and dress",
     "payoff": "bright greens dripping spring water"
-  },
-  {
-    "title": "Kite Flying Over the Fields",
-    "setting": "open fields",
-    "main_ingredient": "paper kite",
-    "main_food": "kite flying",
-    "drink": "lemonade",
-    "accent": "red kite",
-    "companion": "brown dog",
-    "sleeve": "rust red",
-    "activity_chain": "build a paper kite, run along the field path, launch it, watch it climb over the village",
-    "payoff": "red kite high over green fields"
   }
 ]

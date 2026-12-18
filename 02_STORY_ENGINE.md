@@ -3,15 +3,16 @@
 Goal: every video is a new story, but the feeling and rhythm stay the same.
 Style and camera are locked. The story is completely free.
 
-Stories are NOT only cooking. Any small rural life activity works:
-pulling vegetables and washing them in the river, harvesting, fishing,
-collecting eggs, laundry before a storm, repairing a bicycle or a fence,
-feeding ducks, planting seedlings, beachcombing, kite flying, fireflies.
-Cooking is one option among many, never the default every time.
-What matters is one clear activity chain with cause and effect:
-start a task, carry it through step by step, finish with a payoff.
+The core of every story IS cooking. What is free is the opening:
+how the ingredient is gathered before the cooking starts.
+Never open the same way twice. Rotate the lead-in activity:
+pulling vegetables and washing them in the river, harvesting in the
+garden, fishing, collecting eggs, mushroom hunting, market morning,
+beachcombing, digging bamboo shoots, picking fruit, storm chores.
 Example chain: pull daikon from the soil, basket them, wash them
-in the clear river, slice and pickle them, hold the jar up to the light.
+in the clear river, then slice and pickle them, hold the jar up
+to the light. The gathering is the flexible part, the cooking
+and the food payoff are always the heart of the video.
 
 ## Picking a story, use one method only
 
@@ -35,8 +36,9 @@ with `templates/story_brief.md`.
 - Change at least 3 of these every story: setting, activity, main
   ingredient or material, food or finished result, drink, accent
   flower/color, companion animal, sweater sleeve color.
-- Never run the same activity type twice in a row: cooking, harvesting,
-  washing, repairing, animal care, and play must rotate.
+- Never run the same opening lead-in twice in a row: harvesting,
+  river washing, fishing, market, egg collecting, and storm chores
+  must rotate. The cooking core stays, the opening never repeats.
 - The opening is not always a stormy rice field. Rotate: rice fields,
   tea fields, village river, bamboo forest, cloudy coast, village road,
   farmhouse roof, flower meadow.
@@ -52,10 +54,11 @@ About 26 seconds, 16 scenes, hard cuts, uneven durations of 1.1-2.2 seconds.
 
 This is a rhythm, not a fixed plot. Adapt the beats to the activity:
 - Scene 1: establishing wide shot, house, garden, river, or fields.
-- Scenes 2-5: the task begins outdoors, weather may turn,
-  ingredient or material is gathered, picked, caught, or found.
-- Scenes 6-12: the activity chain, one step per scene, in order:
-  wash, carry, chop, repair, plant, feed, build, cook, assemble.
+- Scenes 2-5: the flexible opening. The ingredient is gathered
+  outdoors, weather may turn: pulled, picked, caught, dug, bought,
+  collected, washed in the river. This part changes every story.
+- Scenes 6-12: the cooking chain, one step per scene, in order:
+  wash, chop, transfer, pan, sauce, assemble, oven or pot.
   Each scene's end state is the next scene's starting point.
 - Scene 13: transformation or quiet moment, cheese melts, water
   ripples, steam rises, rain on the window, animal watching.
