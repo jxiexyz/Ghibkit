@@ -1,36 +1,16 @@
-# Scene Table, about 26 seconds total
+# Adaptive shot and keyframe worksheet
+Duplicate rows as needed; do not force a 16-panel count.
+Use one shot row per continuous camera setup. Each shot may contain multiple anchors. Fill the manifest after planning.
 
-Totally locked camera in every scene. Hard cuts everywhere.
-
-CRITICAL: `SHEET SHOWS` is the frozen moment BEFORE the action.
-Nothing has happened yet. No action verbs, no result words in that column.
-`VIDEO DOES` is the action, and that text NEVER goes into the sheet prompt.
-`NEVER IN SHEET` is the result that must not be visible in the panel yet.
-
-Example row:
-| 14 | 1.6s | Close-up POV | Whole uncut cake on a plate, knife blade resting on top, hand holding the handle, nothing cut yet | Knife slowly cuts through, halves separate | Sliced cake, visible filling |
-
-| # | Duration | Shot | SHEET SHOWS (before only, static) | VIDEO DOES (never in sheet prompt) | NEVER IN SHEET |
+| Shot ID | Start–end | Camera/transition | Entry state | Physical action and secondary motion | Exit state |
 |---|---|---|---|---|---|
-| 01 | 1.3s | Wide |  |  |  |
-| 02 | 1.3s |  |  |  |  |
-| 03 | 1.1s | Low wide |  |  |  |
-| 04 | 1.2s | Close-up |  |  |  |
-| 05 | 1.4s | Close-up |  |  |  |
-| 06 | 1.3s | POV |  |  |  |
-| 07 | 1.2s | POV |  |  |  |
-| 08 | 1.1s | POV close |  |  |  |
-| 09 | 1.5s | POV |  |  |  |
-| 10 | 1.7s | Close-up |  |  |  |
-| 11 | 1.4s | POV |  |  |  |
-| 12 | 1.8s | POV |  |  |  |
-| 13 | 1.2s | Wide |  |  |  |
-| 14 | 1.6s | Close-up POV |  |  |  |
-| 15 | 1.4s | Medium |  |  |  |
-| 16 | 1.5s | Close-up POV |  |  |  |
+| S01 | 0–1.5 | Wide, opening | ... | ... | ... |
+| S02 | 1.5–3 | POV close, hard cut | equals S01 exit | ... | ... |
 
-Scene 13 is the breath: rainy window, smallest motion.
-Scene 16 stops before the food is eaten up.
-Before generating the sheet, scan the SHEET SHOWS column for banned words:
-cutting, sliced, pouring, poured, full, baked, golden, cooked, opened,
-split, picked, washed, folded, melted. Rewrite every hit as a before-state.
+| Shot ID | Panel ID | Time | Role | Exact visible composition (hand count, current props, position and state) |
+|---|---|---|---|---|
+| S01 | P01 | 0 | START | ... |
+| S02 | P02 | 1.5 | START | ... |
+| S02 | P03 | 2.8 | RESULT | ... |
+
+For reference mode use SAMPLE instead, actual timestamps and observations, not invented before-state. For original mode every shot has a START at its boundary; future results must not appear in the start frame of that action. A later shot can begin with prior finished state visible. Generate imagery one frame at a time, not all panels in a single grid.

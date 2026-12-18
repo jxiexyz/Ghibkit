@@ -1,49 +1,56 @@
-# Cozy Rainy Iyashikei Cel Kit
+# Ghibkit — Reference-to-Animation Pipeline v4
 
-A kit for a Muse agent to make cozy rainy-day anime videos with a consistent
-style, minimal AI-slop motion, and stories that do not repeat themselves.
-Style codename: `cozy-clean-cel-v3`
-This style is MANDATORY for every video made with this kit.
+A practical two-mode workflow for cinematic cozy hand-drawn animation. The target is the actual source keyframes, not an invented flattened definition of the style. A shot is a camera setup/time segment; a keyframe is a moment in a shot. They are NOT interchangeable.
 
-## Workflow: only 3 steps. Do not overthink.
+## Start here
 
-1. **Pick a story** with `02_STORY_ENGINE.md` or run `engine/pick_story.py`.
-   One new story. Never repeat a food or setting that was just used.
-2. **Make the sheet first, 16 panels.** Follow `03_SHEET_16.md`.
-   Every panel is the frozen moment BEFORE the action. Nothing has happened
-   yet: not cut, not poured, not baked, not opened, not picked.
-   The action happens only in the video, never in the sheet.
-   Action words are banned from sheet text, or the image model
-   will draw the action already finished.
-3. **Generate the video** scene by scene from the sheet panels,
-   following `04_VIDEO_GENERATE.md`. Locked camera, one simple motion
-   per scene, hard cuts, about 26 seconds total.
+Read `AGENT_PROMPT.txt`, then `01_STYLE_LOCK.md`, `02_STORY_ENGINE.md`, `03_SHEET_16.md` (the name is legacy; the sheet is adaptive), `04_VIDEO_GENERATE.md` and `05_QC_REJECT.md`. Existing story rotation utilities remain available in the Git repo; they provide ideas, not a forced plot.
 
-Before sending the result, check `05_QC_REJECT.md`. If anything hits the
-reject list, fix only that scene. Do not redo everything.
+### Mode A — analyze a supplied reference video
 
-## Reading order for the agent
+Use a video-capable model to inspect the actual motion, before and after every edit. CLI detects possible cuts, extracts original pixels and builds a contact sheet. The model must interpret actions and style; an automatic cut list is not the finished analysis.
 
-1. `AGENT_PROMPT.txt` - paste this as the agent's main instruction.
-2. `01_STYLE_LOCK.md` - style, palette, detail level per element. Never changes.
-3. `02_STORY_ENGINE.md` - how to pick a new story that is not repetitive.
-4. `03_SHEET_16.md` - how to make a consistent 16-panel sheet.
-5. `04_VIDEO_GENERATE.md` - per-scene video prompts, audio, final assembly.
-6. `05_QC_REJECT.md` - reject checklist for slop and hallucination.
+Requirement: Python 3.10+, Pillow and FFmpeg + ffprobe on PATH.
 
-## Non-negotiable rules
+```bash
+python -m pip install -r requirements.txt
+python kit.py inspect examples/reference_forest/input/source.mp4 --out outputs/review --fps 1.5
+python kit.py validate examples/reference_forest/manifest.json
+python kit.py build examples/reference_forest/manifest.json --out outputs/forest
+python kit.py prompts examples/reference_forest/manifest.json --out outputs/forest
+```
 
-- The style is identical in every scene and every story. Only the story changes.
-- The camera is totally locked. No pan, tilt, zoom, dolly, tracking, handheld.
-  The background in the first and last frame of a scene is identical, 0px shift.
-- A sheet panel is the state before the action. The cake is still whole
-  before it is cut. NOT already cut. The tea is not poured yet.
-  The dough is not baked yet.
-- One scene, one main motion, plus one small background motion
-  (rain, ripples, fire, steam, curtain). Nothing else moves.
-- No watermark, text, logo, face, full person, or black bars.
-- Natural native clip audio only. Never add artificial sound effects per action.
-- MANDATORY MUSIC: after editing and joining, mix
-  `audio/music-background-15pct.mp3` at exactly 15% volume under the
-  natural audio, trimmed to the final duration. This exact track,
-  every video, no substitute.
+For your own video, replace the input path and author a new manifest based on the review, including confirmed crop, duration and sampled timestamps. The sample's 16 camera setups and 24 keyframes come from a 24.63 s forest-cooking clip, not a universal rule. `outputs/forest/shot_reference.png` is built from actual video frames. The private ZIP also includes the original example sheet and a fully authored 26k-character detailed video prompt.
+
+If using the public GitHub repo, supply your own authorized `examples/reference_forest/input/source.mp4` to reproduce this exact analysis; the user-provided video and extracted images are not re-published. Work with a different source by creating a matching manifest.
+
+### Mode B — make a NEW story
+
+```bash
+python kit.py validate examples/original_garden/manifest.json
+python kit.py prompts examples/original_garden/manifest.json --out outputs/garden
+# Generate ORIGINAL images externally using the visual anchor(s) and individual prompt files.
+# Put each approved PNG in the manifest's relative image path:
+# examples/original_garden/frames/P01.png ... P25.png
+python kit.py build examples/original_garden/manifest.json --out outputs/garden
+```
+
+The 29.5 s garden-before-rain example is a complete new shot plan with one start frame per shot plus selected intermediate/result anchors. It is NOT a pre-rendered image sheet. Generate each full-size keyframe using your chosen image model, compare against the approved style anchors, review each shot, then assemble with the script. Never generate an entire low-resolution grid as the only master asset.
+
+The manifest is the source of truth. See `docs/MANIFEST.md`. Use `kit.py validate` after every timing or state change, and `kit.py prompts` after every accepted shot change. Per-shot video prompts are generated from the plan, then refine motion and transitions based on the actual approved frames.
+
+## Output deliverables
+- Original frame contact sheet or original storyboard sheet (with headings and timestamps for reference).
+- Individual full-resolution frames for I2V; these are not grid crops.
+- Manifest recording shot, frame role, action/state chain, composition and timing.
+- Detailed English film prompt and individual image prompts in original mode.
+- Optional edited video only after running your external video generator, reviewing and assembling clips.
+
+The CLI does not call an image/video generation API, infer semantic content, check hand anatomy, or guarantee model fidelity. It handles repeatable extraction, metadata/candidate cuts, structure validation, prompt composition and assembly. Use the agent for creative analysis, image/video generation and visual QC.
+
+## Tests
+```bash
+python -m unittest discover -s tests -v
+```
+
+Reference media supplied privately must remain private unless you have permission to publish it.

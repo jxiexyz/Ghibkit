@@ -1,0 +1,444 @@
+{
+  "mode": "original",
+  "title": "COZY 2D ANIMATION — GARDEN BEFORE THE RAIN",
+  "duration": 29.5,
+  "aspect": 1.7777777777777777,
+  "style": "Cozy hand-drawn 2D cel animation. Painterly environmental plates: layered foliage, soft atmospheric depth, moss and irregular brush shapes; crisp foreground cels. Thin warm brown/charcoal/deep green organic contour with selectively thicker silhouette and fine interior lines. Warm peach skin, distinct tan cel-shadow shapes and realistic adult hand anatomy. Distinct base, shadow and occasional highlight planes; controlled local detail on leaf veins, woven bamboo, wood grain, fish scales, water reflections and ceramic rims. Do not flatten all surfaces or add global noise. Cool slate-blue storm sky, deep garden greens, sunlit honey wood, pale vegetables and dark iron cookware. Warm amber kitchen against cool wet blue-green yard. Contrast cool environment and warm cooking light. Full landscape compositions, purposeful depth, no photorealism, CGI, vector cartoon, thick outlines, airbrushed foreground or generic pastel wash.",
+  "continuity": "New original location: a low rural timber cottage with pale plaster wall, blue-gray tiled roof, shaded porch on left, clothesline beside path, vegetable beds beyond; view of the same garden through a wood-framed kitchen window. Pale cream towel and light blue shirt on fixed clothesline. One tan shallow wicker basket; three small carrots and a bunch of leafy bok choy. Same adult bare peach hands with pale rolled linen cuff when visible. Same sink, wooden board, steel knife, dark iron wok, wooden spatula and off-white serving bowl. Weather sequence: sun -> cloud -> strong wind -> lightning -> driven rain outside, cool rainy window while warm kitchen stays dry. No fish, source story copying, new animals or random props.",
+  "audio": "Suggested: light birds and footsteps, increasing wind, cloth rustling, thunder, driven rain, running tap, knife on wood, wok sizzle, ceramic setdown. Use native sound where possible; add existing kit music if requested and licensed, under natural sound.",
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 1.5,
+      "camera": "Wide from path; cottage right, garden left, laundry midground",
+      "action": "Establish house, open path and sunny garden; subtle breeze and light",
+      "motion": "Cloud shadows drift softly; laundry gently stirs",
+      "state_in": "Opening environment established; no prior action.",
+      "state_out": "House, route and sunny garden established.",
+      "cut": "opening",
+      "panels": [
+        {
+          "id": "P01",
+          "time": 0,
+          "label": "ESTABLISH",
+          "caption": "Sunny house and garden",
+          "composition": "No hands. Blue-gray tiled cottage on right, pale shirt and towel on line, garden beyond left foreground, sunlit path and spatial depth.",
+          "role": "start",
+          "image": "frames/P01.png"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 1.5,
+      "end": 2.8,
+      "camera": "POV downward-forward along path",
+      "action": "Walk to garden with empty basket in left hand",
+      "motion": "Low restrained forward movement, basket shifts subtly with stride",
+      "state_in": "House, route and sunny garden established.",
+      "state_out": "Cook at garden with empty basket.",
+      "cut": "hard cut",
+      "panels": [
+        {
+          "id": "P02",
+          "time": 1.5,
+          "label": "WALK",
+          "caption": "Carry empty basket toward garden",
+          "composition": "Left hand gripping same empty shallow basket in lower-left, dirt path and raised garden beds ahead, cottage porch behind to right if visible; only one hand.",
+          "role": "start",
+          "image": "frames/P02.png"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "start": 2.8,
+      "end": 4.5,
+      "camera": "Close at garden soil, first-person",
+      "action": "Pull three carrots from soil in compressed matching action; lift visible roots",
+      "motion": "Grip, roots emerge, soil falls, leaves bend",
+      "state_in": "Cook at garden with empty basket.",
+      "state_out": "Three carrots harvested, bok choy still growing.",
+      "cut": "hard cut",
+      "panels": [
+        {
+          "id": "P03",
+          "time": 2.8,
+          "label": "GRASP",
+          "caption": "Carrot tops still rooted",
+          "composition": "Two hands close around carrot greens, three adjacent root crowns at soil line, plants behind; none uprooted.",
+          "role": "start",
+          "image": "frames/P03.png"
+        },
+        {
+          "id": "P04",
+          "time": 4.1,
+          "label": "PULL",
+          "caption": "Fresh carrots lifted",
+          "composition": "Hands hold three orange carrots above soil, dangling roots and crumbs, clear holes below.",
+          "role": "result",
+          "image": "frames/P04.png"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "start": 4.5,
+      "end": 6.0,
+      "camera": "Oblique garden close / basket at lower edge",
+      "action": "Harvest bok choy and settle roots and leaves beside carrots in basket",
+      "motion": "Leaves compress then settle",
+      "state_in": "Three carrots harvested, bok choy still growing.",
+      "state_out": "Basket holds three carrots and one bok choy bunch.",
+      "cut": "hard cut",
+      "panels": [
+        {
+          "id": "P05",
+          "time": 4.5,
+          "label": "PICK",
+          "caption": "Grip bok choy at base",
+          "composition": "One hand grips bok choy stem base near ground; basket lower right with three carrots visible.",
+          "role": "start",
+          "image": "frames/P05.png"
+        },
+        {
+          "id": "P06",
+          "time": 5.7,
+          "label": "COLLECT",
+          "caption": "Vegetables in basket",
+          "composition": "Hands settle harvested bok choy beside exactly three carrots inside shallow wicker basket, visible stems and roots.",
+          "role": "result",
+          "image": "frames/P06.png"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "start": 6.0,
+      "end": 7.3,
+      "camera": "Low upward angle from garden",
+      "action": "Dark cloud bank advances across sky and reduces daylight",
+      "motion": "Slow clouds; taller plants sway as wind grows",
+      "state_in": "Basket holds three carrots and one bok choy bunch.",
+      "state_out": "Clouds cover sun; cook still at garden with basket of vegetables.",
+      "cut": "hard cut",
+      "panels": [
+        {
+          "id": "P07",
+          "time": 6.0,
+          "label": "WEATHER",
+          "caption": "Storm approaches over garden",
+          "composition": "Zero hands; gray-blue clouds cover bright sky, treetops and roof edge frame bottom, strong contrast, no rain yet.",
+          "role": "start",
+          "image": "frames/P07.png"
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "start": 7.3,
+      "end": 8.7,
+      "camera": "Medium low angle toward house and clothesline",
+      "action": "Wind catches towel and shirt, branches lean same direction",
+      "motion": "Cloth billows, leaves sweep consistently; clothes remain clipped",
+      "state_in": "Clouds cover sun; cook still at garden with basket of vegetables.",
+      "state_out": "Strong wind; laundry still outside; basket ready to carry home.",
+      "cut": "hard cut",
+      "panels": [
+        {
+          "id": "P08",
+          "time": 7.3,
+          "label": "WIND",
+          "caption": "Laundry billows in gust",
+          "composition": "No hands. Two clipped garments visibly stretched toward right by strong gust, line fixed in garden beside porch, bluish sky.",
+          "role": "start",
+          "image": "frames/P08.png"
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "start": 8.7,
+      "end": 10.0,
+      "camera": "First-person forward path approaching porch",
+      "action": "Return briskly with vegetable basket held low, stop at porch",
+      "motion": "Subtle controlled stride, foliage bends, basket stable",
+      "state_in": "Strong wind; laundry still outside; basket ready to carry home.",
+      "state_out": "Cook at porch with basket; both garments outside.",
+      "cut": "hard cut",
+      "panels": [
+        {
+          "id": "P09",
+          "time": 8.7,
+          "label": "RETURN",
+          "caption": "Carry harvest back toward porch",
+          "composition": "One left hand carrying basket with three carrots and bok choy, cottage and clothesline immediately ahead, path matches opening.",
+          "role": "start",
+          "image": "frames/P09.png"
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "start": 10.0,
+      "end": 12.1,
+      "camera": "Medium POV close at clothesline",
+      "action": "Set basket on dry porch ledge; unclip and gather two garments",
+      "motion": "Hands release basket first in implied cut-in, then pinch clips and gather cloth moving in wind",
+      "state_in": "Cook at porch with basket; both garments outside.",
+      "state_out": "Vegetables on porch ledge; both garments collected indoors; line empty.",
+      "cut": "hard cut",
+      "panels": [
+        {
+          "id": "P10",
+          "time": 10.0,
+          "label": "LAUNDRY",
+          "caption": "Hands reach clipped cloth",
+          "composition": "Both hands at two clips on line; pale cream towel and blue shirt still attached, basket visible on porch ledge below.",
+          "role": "start",
+          "image": "frames/P10.png"
+        },
+        {
+          "id": "P11",
+          "time": 11.7,
+          "label": "GATHER",
+          "caption": "Cloth gathered in arms",
+          "composition": "Hands cradle folded loose towel and blue shirt at chest level, empty line behind, basket unchanged on dry porch ledge.",
+          "role": "result",
+          "image": "frames/P11.png"
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "start": 12.1,
+      "end": 13.2,
+      "camera": "Low sky insert from porch edge",
+      "action": "Brief lightning flash illuminates storm clouds beyond trees",
+      "motion": "Flash then darkens, trees bend",
+      "state_in": "Vegetables on porch ledge; both garments collected indoors; line empty.",
+      "state_out": "Lightning observed; laundry safe; harvested basket sheltered at porch.",
+      "cut": "hard cut",
+      "panels": [
+        {
+          "id": "P12",
+          "time": 12.1,
+          "label": "LIGHTNING",
+          "caption": "Lightning outside cottage",
+          "composition": "No hands. Bright fork lightning behind blue-gray clouds, roof edge and bent trees at bottom; no repeated flash in frame.",
+          "role": "start",
+          "image": "frames/P12.png"
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "start": 13.2,
+      "end": 14.7,
+      "camera": "Wide from covered porch / garden",
+      "action": "Driven rain begins across same garden; empty line confirms laundry removed",
+      "motion": "Slant rain, puddle splashes, foliage wind",
+      "state_in": "Lightning observed; laundry safe; harvested basket sheltered at porch.",
+      "state_out": "Rain outside; laundry removed; harvested basket brought into kitchen in implied time cut.",
+      "cut": "hard cut",
+      "panels": [
+        {
+          "id": "P13",
+          "time": 13.2,
+          "label": "RAIN",
+          "caption": "Rain sweeps empty clothesline",
+          "composition": "No hands. Same garden and bare clothesline, driven rain across roof and path, puddles and wet leaves; no clothes remain.",
+          "role": "start",
+          "image": "frames/P13.png"
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "start": 14.7,
+      "end": 16.6,
+      "camera": "High sink close near wood window",
+      "action": "Wash harvested carrots and greens under clean tap water",
+      "motion": "Steady water, splashes, hands turn vegetables",
+      "state_in": "Rain outside; laundry removed; harvested basket brought into kitchen in implied time cut.",
+      "state_out": "Carrots and bok choy clean in bowl; storm continues outside.",
+      "cut": "hard cut",
+      "panels": [
+        {
+          "id": "P14",
+          "time": 14.7,
+          "label": "WASH",
+          "caption": "Raw harvest at sink",
+          "composition": "Two hands over colander with three carrots and bok choy; running tap stream first contacts leaves, rainy window behind.",
+          "role": "start",
+          "image": "frames/P14.png"
+        },
+        {
+          "id": "P15",
+          "time": 16.2,
+          "label": "DRAIN",
+          "caption": "Clean vegetables in colander",
+          "composition": "Water drips from washed whole bunch and three carrots in colander; hands finishing rinse, same sink.",
+          "role": "result",
+          "image": "frames/P15.png"
+        }
+      ]
+    },
+    {
+      "id": "S12",
+      "start": 16.6,
+      "end": 19.2,
+      "camera": "Top-down wood board",
+      "action": "Trim clean produce and slice carrots and greens sequentially",
+      "motion": "Knife strokes with safe curled grip, pieces separate naturally",
+      "state_in": "Carrots and bok choy clean in bowl; storm continues outside.",
+      "state_out": "Carrots sliced; bok choy chopped and ready for wok.",
+      "cut": "hard cut",
+      "panels": [
+        {
+          "id": "P16",
+          "time": 16.6,
+          "label": "PREP",
+          "caption": "Uncut vegetables and knife",
+          "composition": "Left hand steadies clean carrot; right hand holds knife above board; other carrots and bok choy beside it, all whole.",
+          "role": "start",
+          "image": "frames/P16.png"
+        },
+        {
+          "id": "P17",
+          "time": 18.8,
+          "label": "CUT",
+          "caption": "Cut vegetables on board",
+          "composition": "Carrot rounds accumulated at right; blade making last cut through bok choy stems, remaining bunch to left.",
+          "role": "action",
+          "image": "frames/P17.png"
+        }
+      ]
+    },
+    {
+      "id": "S13",
+      "start": 19.2,
+      "end": 21.5,
+      "camera": "Oblique close of dark iron wok by rainy window",
+      "action": "Transfer sliced carrots first and then chopped bok choy into lightly oiled hot wok",
+      "motion": "Pieces tumble, oil sizzles, steam begins",
+      "state_in": "Carrots sliced; bok choy chopped and ready for wok.",
+      "state_out": "Carrots and greens in wok, starting to cook.",
+      "cut": "hard cut",
+      "panels": [
+        {
+          "id": "P18",
+          "time": 19.2,
+          "label": "TRANSFER",
+          "caption": "Vegetables above empty wok",
+          "composition": "Two hands tilt wooden board over dark iron wok, carrot rounds and chopped bok choy still supported on board.",
+          "role": "start",
+          "image": "frames/P18.png"
+        },
+        {
+          "id": "P19",
+          "time": 21.0,
+          "label": "SIZZLE",
+          "caption": "Vegetables contact hot wok",
+          "composition": "Carrots and greens in pan, wooden board moved away, steam at edges, oil catches warm highlight.",
+          "role": "result",
+          "image": "frames/P19.png"
+        }
+      ]
+    },
+    {
+      "id": "S14",
+      "start": 21.5,
+      "end": 24.2,
+      "camera": "Closer wok POV with same spatial orientation",
+      "action": "Stir and turn with wooden spatula until vegetables glossy and tender; compress cooking time through shot progression",
+      "motion": "Food responds to contact, leaves wilt, steam lifts",
+      "state_in": "Carrots and greens in wok, starting to cook.",
+      "state_out": "Cooked mixed vegetables ready to plate.",
+      "cut": "hard cut",
+      "panels": [
+        {
+          "id": "P20",
+          "time": 21.5,
+          "label": "STIR",
+          "caption": "Stir vegetables in wok",
+          "composition": "Right hand holds flat wood spatula in contact with bright vegetables inside the same dark wok, poised to turn the food. Greens are still firm; no final cooked state yet.",
+          "role": "start",
+          "image": "frames/P20.png"
+        },
+        {
+          "id": "P21",
+          "time": 23.9,
+          "label": "COOKED",
+          "caption": "Glossy tender vegetables",
+          "composition": "Cooked greens darker and softer, carrots warm, gentle vapor; spatula rests at pan side.",
+          "role": "result",
+          "image": "frames/P21.png"
+        }
+      ]
+    },
+    {
+      "id": "S15",
+      "start": 24.2,
+      "end": 26.2,
+      "camera": "High medium close at wooden table",
+      "action": "Spoon or slide cooked vegetables into off-white bowl with contact and settle",
+      "motion": "Gravity, displaced steam, bowls stable",
+      "state_in": "Cooked mixed vegetables ready to plate.",
+      "state_out": "Vegetables plated; meal at table with rice.",
+      "cut": "hard cut",
+      "panels": [
+        {
+          "id": "P22",
+          "time": 24.2,
+          "label": "PLATE",
+          "caption": "Transfer from wok into bowl",
+          "composition": "Left hand holds the wok handle, right hand holds wooden spatula at its lip; vegetables are visibly still in wok, empty off-white bowl below, rainy window and wood.",
+          "role": "start",
+          "image": "frames/P22.png"
+        },
+        {
+          "id": "P23",
+          "time": 25.8,
+          "label": "SERVE",
+          "caption": "Finished vegetables in ceramic bowl",
+          "composition": "Off-white bowl containing finished carrots and greens, subtle steam, utensils retreat, warm wood and cool rain beyond.",
+          "role": "result",
+          "image": "frames/P23.png"
+        }
+      ]
+    },
+    {
+      "id": "S16",
+      "start": 26.2,
+      "end": 29.5,
+      "camera": "High three-quarter table payoff, window behind",
+      "action": "Set bowl down next to warm rice, withdraw hands; rain visible through window, hold finished meal",
+      "motion": "Soft steam, rain on glass, gentle environmental motion",
+      "state_in": "Vegetables plated; meal at table with rice.",
+      "state_out": "Finished meal served; rain continues; garden-to-table story complete.",
+      "cut": "hard cut",
+      "panels": [
+        {
+          "id": "P24",
+          "time": 26.2,
+          "label": "MEAL",
+          "caption": "Vegetables and rice on table",
+          "composition": "Hands hold the filled bowl just above the open spot at foreground of table; rice bowl and tea cup already on table, warm highlights and rain beyond. The vegetable bowl has not yet been set down.",
+          "role": "start",
+          "image": "frames/P24.png"
+        },
+        {
+          "id": "P25",
+          "time": 29.0,
+          "label": "PAYOFF",
+          "caption": "Peaceful finished meal",
+          "composition": "No hands; finished vegetable bowl and rice on same wooden table, steam and rain beyond window, calm end hold.",
+          "role": "result",
+          "image": "frames/P25.png"
+        }
+      ]
+    }
+  ]
+}

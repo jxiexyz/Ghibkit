@@ -60,9 +60,9 @@ def main():
     print(f"- Activity chain: {pick.get('activity_chain','')}")
     print(f"- Payoff: {pick.get('payoff','')}")
     print()
-    print("Next step: make the 16-panel sheet, every panel in the state")
-    print("BEFORE the action, following 03_SHEET_16.md. Then generate")
-    print("the video scene by scene following 04_VIDEO_GENERATE.md.")
+    print("Next step: build a causal shot manifest using 02_STORY_ENGINE.md.")
+    print("Plan adaptive START/ACTION/RESULT anchors and approve individual frames.")
+    print("Follow 03_SHEET_16.md and 04_VIDEO_GENERATE.md for storyboard and animation.")
 
     if args.commit:
         new = not os.path.exists(LOG)
@@ -79,3 +79,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

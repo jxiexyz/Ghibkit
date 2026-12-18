@@ -1,81 +1,34 @@
-# 04 Generate the Video: minimal-slop motion
+# 04 — Animation and edit
 
-## Formula
+## Build the prompt from actual storyboard
+Use English, detailed where useful. Start with style and aspect, then identify shot ranges AND panel roles/timestamps, framing, foreground/subject action, material behavior, camera movement, continuity, entry/result state, cut logic, audio and negative constraints. The reference sheet is a temporal guide; never render the sheet layout.
 
-Locked camera + one simple motion per scene + fast hard cuts.
-Depth comes from objects moving toward or away from the camera,
-never from the camera moving.
+For each shot: show the correct start state, purposeful motion, contact and intermediate movement, resulting state; preserve environment, color, linework, object identity and size. If there are two or more anchors in one shot, explain the transition physically instead of requesting separate cuts for each anchor. A longer compound action can be in one continuous camera setup (e.g. pouring water, adding greens, ladle); break it into contiguous generated clips if necessary for reliable I2V and hide a justified time cut.
 
-- Generate image-to-video, 3-5 seconds per scene, from the sheet panel.
-- Trim the best part to the table duration, 1.1-2.2 seconds per scene.
-- Join everything with hard cuts. No dissolve, no fade between scenes.
-- About 26 seconds total, 16 scenes.
-- Important or two-stage actions get 1.7-1.9 seconds.
-  Quick inserts get about 1.0 second. Uneven durations are deliberate.
+## Provider adapter — do not assume all features exist
+- Multi-shot reference-sheet model: give labeled sheet + full prompt; ask for full-screen chronological shots and no grid. Confirm provider duration/aspect limits; split into sensible sequence groups if required.
+- Start-frame-only I2V: use the corresponding original START PNG, not a reference thumbnail from mid-action, and concise motion-specific prompt. Select intended duration if supported. Use actual start frame, not random later point. If re-creating a reference from a sampled moment, obtain or plan a true start for the shot separately.
+- Start+end model: provide matched START and RESULT from the same camera setup if supported, plus physical pathway. Do not use end-frame from a different angle.
+- Multi-keyframe model: provide the available supported timing controls and ACTION anchors. Do not claim any model supports this unless verified.
+- Generate clips and choose actual segment preserving contact and result. Longer generation is fine, but do not blindly trim first N seconds: inspect and trim by action.
 
-## Allowed motions, pick ONE per scene
+## Motion recipe
+Primary action has object, contact, direction, speed, acceleration, follow-through and resulting state. Secondary motions can include rain, water, fire, foliage, steam. Several naturally related sub-actions are allowed; no arbitrary limit of one verb. Camera stable for tactile work; selective motivated move for walking, setup reveal, or continuation matching style. Don't add shake/zoom to compensate for frozen bodies. Show environment responding to action, such as roots leaving holes or drips creating rings.
 
-Clouds rolling, leaves blowing, rain falling, a drip falling and ripples
-expanding, a flower swaying slightly, a hand picking, a hand cutting,
-pouring, stirring slowly, folding, pushing a tray in, pulling a tray out,
-fire flickering, food changing color as it bakes, steam rising,
-a curtain swaying, an animal walking a short distance or blinking,
-food being lifted toward the camera.
+Per-shot prompt structure:
+```
+Make one full-screen 16:9 shot, using attached approved START as the initial image.
+Camera: [shot size, direction, stable or motivated movement].
+Current state: [object placement, exact hand/tool contact, material].
+From t=0: [anticipation or action already underway]; [primary movement].
+Then: [contact reaction and outcome]; finish [state matching next shot].
+Keep style, camera geography, hands, local color, background landmarks, prop scale.
+Secondary motion: [specific natural movement]. Sound: [if supported].
+No grid, watermark, extra hands, prop teleportation, impossible intersection,
+unprompted transitions, frozen slideshow or morphing.
+```
 
-One small background motion may run under the main action:
-rain, ripples, fire, steam, clouds, curtain. That is all.
+## Assembly and audio
+Prefer direct purposeful cuts. Match action direction and next shot's state. Preserve aspect without black bars and join consistently encoded clips. Review sound synchronization. Native natural audio is preferred; use subtle ambience and optional appropriate action sound only if needed, not invented source observations. Existing kit music `audio/music-background-15pct.mp3` at 15% is the final-video default when available and authorized, unless user asks otherwise; keep under ambience. No narration unless requested. Avoid claiming final audio or render exists if only prompts were delivered.
 
-## Forbidden motions, this is where AI slop comes from
-
-- Any camera movement: pan, tilt, zoom, dolly, tracking, handheld, push-in.
-- Two main actions in one scene.
-- Objects morphing, melting, appearing, disappearing, or changing color,
-  other than the planned baking transformation.
-- Extra hands, changing finger counts, hands passing through objects.
-- A person, face, or new animal appearing mid-scene.
-- Fast, spinning, jumping, or anti-gravity motion.
-- The background changing shape, the window shifting,
-  the landscape becoming a different place.
-
-If the model starts hallucinating, do not write a longer prompt.
-Simplify the motion: one verb, one object, one clear direction.
-
-## Per-scene video prompt template
-
-    Animate this exact start frame in cozy-clean-cel-v3 style.
-    Locked-off static camera, no zoom, no pan, no camera movement.
-    The scene begins in the BEFORE state shown in the frame.
-    Only this motion: [ONE MOTION, for example: the knife slowly cuts
-    through the whole cake and the two halves separate slightly].
-    Secondary motion only: [rain / ripples / fire / steam / curtain].
-    Keep the same clean cel shading, same colors, same composition,
-    same hands and sleeve color, same number of objects.
-    No new objects, no face, no text, no watermark, no morphing,
-    no style change, no photorealism.
-
-## Audio
-
-- Use the natural native audio of the clips as the main sound:
-  wind, rain, room tone, and the action sounds already in the clip.
-- Never add artificial or synthesized sound effects per action in post.
-  They sound fake.
-- Only gentle level-matching across cuts and tiny anti-click fades
-  at the cut points.
-- MANDATORY MUSIC: after the scenes are edited and joined into one
-  video, mix in `audio/music-background-15pct.mp3` at exactly 15%
-  volume under the natural audio. This exact track, every video,
-  no substitute. The file is about 100 seconds: trim it to the final
-  video duration, gentle fade in and out, never covering the
-  natural audio. A finished video without this music at 15%
-  is not finished.
-- No dialogue, no narration.
-- If the generated clips are completely silent, use one natural rain
-  ambience bed running from start to finish. Still never add
-  artificial per-action effects one by one.
-
-## Final assembly
-
-- One joined finished video file, never separate parts.
-- 16:9 full-frame, no black bars, no watermark, no text.
-- Verify: about 26 seconds, 16 scenes, locked backgrounds,
-  identical style, rain continuity, natural audio audible above the music.
+Deliver one joined video if requested/actually generated, otherwise the reference sheet and detailed prompt. Do not present a generated storyboard as a rendered animation.

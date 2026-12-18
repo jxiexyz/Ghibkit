@@ -1,100 +1,35 @@
-# 01 Style Lock: cozy-clean-cel-v3
+# 01 — Style lock from actual frames (v4)
 
-MANDATORY STYLE. This exact clean cel-anime look is required for every
-video made with this kit. No exceptions, no substitutions, and above
-all no "improving" it into a richer or more detailed rendering.
+Do not treat "cozy" or a preset name as a style specification. Compare to the approved frames at native resolution. The best reference has two visual layers, not a globally flat image: crisp hand-drawn foreground cels placed on a more atmospheric painted environment. A busy highly textured foreground also misses the target.
 
-Use this 100% in every image and every scene. Never change it between
-scenes, never change it between stories. Only the story content changes.
+## Reference calibration before generating
 
-This v3 replaces cozy-ghibli-detailed-v2. That version was wrong:
-it pushed every surface into rich painterly detail, and the results
-came out busy, textured, and unlike the target. The target is the
-opposite. Clean, flat, simple, readable at thumbnail size.
+Select 3–6 representative reference frames: wide landscape, a dark/light weather state, adult hand and hero object close-up, preparation surface, food/cookware close-up and payoff. Use the real images as visual anchors, not only text. Record the observed rendering below. Style anchors are visual evidence; do not reuse their exact setting or content in an original sheet unless called for.
 
-## Style
+| Element | What to measure and reproduce |
+|---|---|
+| Background | Depth layers; larger irregular painted shapes with selective small detail, atmospheric color transitions, distinct silhouettes. No generic watercolor wash, excessive noise or entirely flat geometry. |
+| Linework | Thin organic dark brown, dark gray or deep green contours; slightly stronger silhouettes, finer inside lines, controlled construction lines. No thick black marker/vector outline. |
+| Cel shading | Hands and objects use distinct flat shapes for base and shadows, occasional highlight plane where material demands. Do not impose exactly two values on every material. |
+| Hands | Warm peach base, angular tan shadows, readable knuckles/nails, simplified realistic adult proportions, same hands and cuffs across scene. |
+| Plants | Broad legible green silhouettes, pale stem faces and sparse meaningful veins, layered foliage. Wide shots have lower detail than close-ups. |
+| Wood/wicker | Honey/umber material-specific grain, weave and edge construction at close range. Suppress tiny detail at distance; do not forbid meaningful detail. |
+| Water | Blue/teal transparent surfaces, visible rocks where clear, selective reflections, highlights, contact ripples and gravity-driven drips. |
+| Weather | Directional wind, cloud progression, slanted rain streaks where visible, lightning used as a short insert. Slate shadows outside, warm inside. |
+| Food | Recognizable raw/cooked forms, local sear marks, moist highlights and texture, restrained steam. Preserve ingredient identity. |
+| Light | Separate local values and dappled daylight; cool shadows vs amber cooking fire. Avoid uniform brown, excessive HDR or pastel bleaching. |
 
-Clean cel-anime, rural Japanese village and home cooking.
-Backgrounds are big simple gouache color shapes. Objects use clean
-2-tone cel shading: one flat base color, one flat shadow tone,
-thin warm dark outlines. Very little micro-detail anywhere.
-Large flat color areas and empty breathing room are correct here,
-not a flaw. Every panel must read clearly at thumbnail size.
+Color palette is sampled per source/story, not a universal hex chart. Observe dominant color, secondary color, accent, shadow temperature and highlight. Keep those relationships consistent. The reference forest uses saturated natural greens, cool teal-blue depths, warm honey wood, tan skin, orange embers and silver-blue fish. The rainy garden story instead uses cool slate-blue storm values with amber indoor warmth. The ratio of clean cels to painted environments is the lock.
 
-Warm-cool color: slate storm light and saturated green outside,
-amber and orange ember warmth inside. Saturated but never neon,
-never washed out.
+## Generation method
 
-## Detail level per element, this is the key, do not skip
+1. Compare three test images against refs: establishing landscape, close-up hand contact, cooked food payoff. Do not generate the entire sheet yet.
+2. Approve one consistent style, then build original location and prop/hand anchors. Record coordinates, colors, identity and shape constraints in the manifest.
+3. Feed the approved visual references to every new frame. Where a setup is repeated, feed its prior approved frame and request only the specified state change. Keep model configuration/seed where possible, but do not assume seed alone ensures consistency.
+4. Generate at intended output aspect (typically 16:9) individually. Review at thumbnail and full size: silhouette, line treatment, local colors, shadows, foreground vs background detail, hand anatomy and physical state.
+5. Repair the offending panel, not the entire sheet. Do not hide drift with a low-resolution grid.
 
-Less detail, on purpose. If an element could be drawn with one
-big shape, draw one big shape. Texture is slop in this style.
+## Camera
+Prefer stable intentional framing inside short shots, with variation in angle and shot size. Pan, dolly, embodied POV tracking or slight push-ins are allowed selectively when motivated by the action and consistent with the source/brief. No blanket zero-pixel movement rule or random camera motion. Do not force a cat, red accent, storm, or any character into every story.
 
-- Grass and fields: simple grass clumps, never individual blades.
-  Tea bushes and crop rows are smooth rounded green mounds with
-  only a few simple curved row lines, never dense stripes.
-- Leaves and trees: large clean leaf silhouettes with almost no
-  veins. Tree canopies are a few big green masses, not thousands
-  of leaves. Bamboo is simple stalks with long clean leaf shapes.
-- Water: one flat blue-grey shape with a few thin white ripple
-  rings. No reflections, no sparkle, no realistic flow texture.
-- Rain: almost no visible raindrops. Rain reads through slate
-  color, wet flat surfaces, and ripple rings, not streaks.
-- Sky and storm: smooth slate-grey cloud masses with soft flat
-  shading. One simple white lightning shape when needed.
-- Wood and stone: mostly flat warm brown or flat grey, with at
-  most one or two simple grain or crack lines. No knots, no
-  detailed plank texture, no worn-edge rendering.
-- House: simple big shapes. Flat roof mass, flat wall color,
-  simple window frames. No tile rows, no plank lines, no antenna
-  detail unless the story needs it.
-- Hands: first-person POV, clean cel shapes, one soft pink shadow
-  tone, simple fingers, clean nails, one consistent sleeve color
-  per story. Never a face, never a full person.
-- Food: simple readable shapes, one flat shadow tone, a few
-  simple browned spots where needed. No glossy highlights, no
-  ingredient micro-texture, no steam detail beyond one soft shape.
-- Cookware and props: flat color, one shadow tone, simple
-  silhouette. No embossed patterns, no reflections, no fabric folds
-  beyond one simple curve.
-- Cat: simple dark blue-grey shape, big amber eyes, pink inner
-  ears, minimal fur detail, sitting at the table.
-
-## Palette
-
-- Storm slate #334A56, pale rain grey #8FA3AD
-- Tea green #59B83A, deep green #174F43
-- Bridge red #C63A2A, camellia pink-red #D93A4E
-- Ember orange #F2A541, wood brown #B96A2B
-- Skin #E8C39A, cream #F5EFE0
-- Rule: outside is slate storm light over saturated green.
-  Inside is warm amber wood and ember orange. Small red accents:
-  flowers, a bridge, a cloth, a tomato.
-
-## Camera and composition
-
-Locked-off static camera, no zoom, no pan, no camera movement.
-One scene, one simple action. Same house, garden, kitchen, window,
-landscape, hands, and cat across all scenes of one story.
-Shot sizes keep changing: wide establishing, medium, POV close-up,
-extreme food close-up, reaction shot. Food fills the frame in
-cooking and payoff scenes. The cat gets the final reaction shot.
-
-## Negative prompt
-
-no watermark, no text, no logo, no face, no full person, no 3D render,
-no photorealism, no richly detailed painterly rendering, no dense
-foliage texture, no micro-detail, no textured brushstrokes, no
-detailed wood grain, no leaf veins, no individual grass blades, no
-gradient-heavy shading, no glossy highlights, no busy backgrounds,
-no chibi, no neon colors, no black bars
-
-## Important: reference sheets are not start-frame sheets
-
-Reference sheets are extracted keyframes from finished videos, so
-they show actions in progress and may carry labels and timestamps.
-Copy their composition, shot sizes, sequence rhythm, and palette.
-Do NOT copy their action states, labels, or watermark into our sheet.
-Our sheet panels are still the frozen moment BEFORE the action,
-following 03_SHEET_16.md. If a reference looks more detailed than
-this file, this file wins: render it clean and flat anyway.
+Negative constraints: no copied watermark, typography, pasted reference grid, CGI gloss, photorealism, vector-like cartoon outlines, excessive brush effects on foreground, smeared textures, neon greens, cloned objects, false depth blur, random style drift.

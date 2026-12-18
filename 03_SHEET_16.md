@@ -1,133 +1,27 @@
-# 03 The 16-Panel Sheet: every panel is BEFORE the action
+# 03 — Adaptive shot-reference sheet (legacy filename)
 
-## THE RULE, READ THIS FIRST
+IMPORTANT: this file supersedes the old rule "16 panels, all BEFORE action." Sheet count is adaptive. A shot reference and an I2V start frame are different artifacts.
 
-Every panel shows the moment BEFORE anything happens.
-Nothing has happened yet in any panel. The action only happens
-later, inside the video. The sheet never shows the action,
-and it never shows the result.
+## A. Video analysis — extracted reference
+1. Run `kit.py inspect VIDEO --out outputs/review --fps 1.5` to probe resolution, fps, duration, detect likely black bars/cuts and create review pages. Inspect the actual moving clip using a video-capable tool. Sample in smaller windows and at higher fps around rapid actions. Frame difference can flag a cut but also fast motion, lightning or lighting changes. Verify each event against the video. Preserve original aspect/crop; override incorrect black-bar detection with `--crop x,y,width,height`.
+2. Identify camera setups and boundaries. Note what changes in foreground and background. Create action anchors from interesting moments (before contact, contact, motion peak, changed result). Include additional samples from the same camera setup if necessary. Do not extract at fixed intervals alone or redraw any panels. Do not mislabel mid-action samples as start frames.
+3. For each selected real timestamp, write a panel with role `sample`, label, caption and composition. Record source path/crop and shot ranges in manifest. Use `kit.py build` to extract source pixels with FFmpeg and place them in ordered Pillow grid. Only remove confirmed black bars; retain the source watermark in analytical extraction if present, but do not generate it in new frames/video.
+4. Deliver a sheet with image panels, labels/time below each panel, title and concise footer. Individual frames are saved separately. Grid reads left-to-right/top-to-bottom. 4 columns works for sequential 16:9 references but can adapt. Distinguish 24 panels vs 16 setups, for example. Format never overrides semantic selection.
+5. Capture style (line, local values, textures, shading, light, anatomy, environment, lens/composition); match the reference rather than generic style words. Describe source audio only if actually reviewed, otherwise propose audio explicitly.
 
-- Cutting a cake: panel = WHOLE uncut cake, knife touching the top.
-  Video = the knife cuts. WRONG panel = cake already sliced.
-- Pouring tea: panel = EMPTY cup, teapot upright beside it.
-  Video = tea streams in. WRONG panel = cup already full.
-- Baking: panel = PALE raw dough. Video = it turns golden.
-  WRONG panel = already golden and baked.
-- Picking fruit: panel = fruit still ON the plant, hand reaching,
-  not touching. Video = the hand picks it.
-  WRONG panel = fruit already in the basket.
-- Opening food: panel = whole, closed, unopened.
-  Video = it opens. WRONG panel = already open showing the filling.
+## B. Original story — planned frame roles
+START: the true first image for one camera shot, with relevant prior actions already resolved. The frame can be in medias res, but must not show the FUTURE result of the action that is supposed to occur during this shot.
+ACTION: chosen moment during that same action, e.g. vegetables lifted with roots, continuous clear water flowing, knife mid-cut. Describe the exact visible state, not every action.
+RESULT: the useful final state/texture/pose, e.g. fish settled in basket, greens rinsed, finished dish. May be used as end-frame if provider supports it. Final finished-dish panel is valid.
 
-If a panel shows the action in progress or already finished,
-the panel is WRONG. Regenerate that panel. Do not make the video from it.
+One START per original shot at shot start, optional later ACTION/RESULT anchors. No automatic extra hard cuts between these anchors. For a static environmental insert a start frame can already show wind/rain. If planning a clip with a single overall start image plus textual transitions, still identify internal camera setups and states.
 
-## Why sheets keep failing, and how to stop it
+## C. Original image generation
+- Fill a shot manifest first; use `kit.py prompts` for per-panel image prompts and video prompt.
+- Use approved visual style anchor(s) and location/character/prop master images. Generate each image individually at full aspect. For repeated angle/objects use prior approved image and change only what the state requires. Never rely on the full collage as the only source of usable start frames.
+- The image prompt contains camera, exact moment, hand count where relevant, objects and current state. Exclude future results from a START description. The animated motion and full outcome belong in the video prompt; ACTION and RESULT frames themselves are legitimate.
+- Inspect each frame at native size, repair local failures. Save images as relative paths from manifest. The script enforces target aspect and refuses missing images. Assemble labeled sheet with `kit.py build`. Optionally share the individual clean PNGs with provider that accepts single-frame images.
+- If an image generator supports only grid output, use it as a draft board to critique. Generate approved high-resolution individual frames afterwards. Do not pass tiny thumbnails to video as if they were full-res master images.
 
-Image models draw what the prompt says. If the sheet prompt contains
-action words like "cutting", "pouring", "baked", "sliced", "picked",
-the model draws the action already done. That is the bug.
-
-So the sheet prompt must contain ONLY the frozen before-state.
-The action belongs in the video prompt only. Never mix them.
-
-## Mandatory process, in this order
-
-1. Write the scene table first, with three separate columns per scene:
-   - `SHEET SHOWS` - the frozen before-state, static, nothing happening.
-   - `VIDEO DOES` - the action. This text NEVER goes into the sheet prompt.
-   - `NEVER IN SHEET` - the result that must not be visible yet.
-2. Check every `SHEET SHOWS` line: it must contain no action verb
-   and no result word. Banned in sheet text: cutting, sliced, pouring,
-   poured, full cup, baked, golden, cooked, opened, split, picked,
-   washed, folded, melted, steaming finished dish.
-   Rewrite any line that contains them into its before-state.
-3. Build the sheet image prompt ONLY from the `SHEET SHOWS` lines
-   plus the style lock. Do not paste the story summary,
-   do not paste the `VIDEO DOES` column, do not describe the plot.
-4. Generate the sheet. Inspect all 16 panels one by one against
-   `NEVER IN SHEET`. Any panel showing the action or the result
-   is rejected and regenerated before any video work starts.
-
-## How to write a before-state line
-
-Formula: [static composition] + [object untouched and intact] +
-[hand or tool positioned, not yet acting] + [nothing has happened yet]
-
-- Tool touches or hovers, it does not act: "knife blade resting on top
-  of the whole uncut cake", never "knife cutting the cake".
-- Container is empty or closed: "empty cup, teapot upright with lid on",
-  never "pouring tea into the cup".
-- Food is raw, pale, whole, closed: "pale raw dough in the pan",
-  never "golden baked bread".
-- Ingredient is still in place: "three strawberries still on the plant,
-  hand reaching toward one, fingers not touching it yet".
-- Tray, logs, ingredients are still outside: "tray of pale dough
-  in front of the open oven, not inside yet".
-
-## Sheet image prompt template
-
-    Create one clean 4x4 storyboard sheet, 16 landscape 16:9 panels,
-    read left to right, top to bottom, no text, no numbers, no watermark.
-    Style: cozy-clean-cel-v3. [paste 01_STYLE_LOCK.md]
-    CRITICAL: every panel is a frozen moment BEFORE the action.
-    Nothing has happened yet in any panel. No action in progress,
-    no finished result, no cut food, no poured drink, no baked color,
-    no picked fruit, no opened food. Objects are whole, intact,
-    untouched, raw or empty. Hands are positioned but not yet acting.
-    Same house, same window, same landscape, same hands,
-    same [sleeve color] sweater sleeves in every panel.
-    Panel 1: [SHEET SHOWS line 1, before-state only]
-    Panel 2: [SHEET SHOWS line 2, before-state only]
-    ... Panel 16: [SHEET SHOWS line 16, before-state only]
-
-## Sheet format
-
-- One sheet image, 4x4 grid, 16 panels, landscape 16:9 each.
-- Clean sheet: no text, no numbers, no watermark.
-  A labeled version for humans is a separate file.
-- Cut the 16 panels from this same sheet into start frames.
-  Do not regenerate panels one by one, or house, hands, and colors drift.
-- Same house, window, landscape, hands, sleeve color, companion animal,
-  and prop counts in every panel. Exactly the counts from the brief.
-- Shot sizes keep changing: wide, medium, close-up, extreme close-up.
-- One small background motion is planned per scene for the video
-  (rain, ripples, fire, steam, curtain), but the panel itself is still.
-
-## Hand rule, count them panel by panel
-
-Hands are the easiest place for a sheet to turn into slop.
-
-- Plan in the scene table exactly which panels contain hands.
-  Hands appear only in panels where a hand is needed for the next motion.
-  Every other panel has zero hands.
-- No panel ever shows more than 2 hands. No extra or partial third hand
-  at any edge, no extra fingers, no hands passing through objects.
-- In the sheet prompt, state the hand count for every panel explicitly,
-  for example `Panel 7: ... Exactly 2 hands.` and
-  `Panel 8: ... Zero hands.`
-- After generating, count the hands in all 16 panels one by one before
-  showing the sheet. A panel with 3 hands is rejected and regenerated,
-  even if everything else in the panel looks good.
-- Count hero props the same way, panel by panel. If the brief says
-  exactly 3 apples, 5 shrimp, or 6 croissants on a tray, every panel
-  that shows them shows exactly that count.
-
-## Reference sheets are not start-frame sheets
-
-A shot-reference sheet is extracted keyframes from a finished video.
-Its panels show actions in progress, and it may carry labels,
-timestamps, and watermarks. Copy its style, detail level, color,
-shot sizes, and sequence rhythm only.
-
-Never copy a reference panel's action state, labels, or watermark
-into the clean sheet. Convert every reference beat into its frozen
-before-state first, then write the sheet prompt from those
-before-state lines only.
-
-## Quick test before generating any video
-
-For every panel ask: "What is about to happen next?"
-- Clear answer, and it has not happened yet: panel is correct.
-- It is already happening, or already finished: panel is wrong.
-  Regenerate it. Do not proceed to video with a wrong panel.
+## Sheet QC
+Check all panels in reading order; same shot anchors must keep framing and prop identities. Check hand counts, finger contact, spatial placement, weather/state progression, ingredients, style and timestamps. Do not reject a reference sample or planned action/result simply for showing motion. Reject inconsistencies with its own frame role.
